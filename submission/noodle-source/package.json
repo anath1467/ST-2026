@@ -1,0 +1,51 @@
+{
+  "name": "noodle",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:testing": "node software-testing-tests/tests/validation/run-checks.cjs site",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b",
+    "test": "vitest run --config software-testing-tests/vitest.lo3.config.ts",
+    "test:all": "node software-testing-tests/tests/validation/run-checks.cjs all",
+    "test:lo3": "vitest run --config software-testing-tests/vitest.lo3.config.ts",
+    "test:lo3:final": "node software-testing-tests/tests/record-final-run.cjs",
+    "test:browser": "node software-testing-tests/tests/validation/run-checks.cjs browser",
+    "test:tools": "node software-testing-tests/tests/validation/run-checks.cjs tools",
+    "coverage:lo3": "vitest run --config software-testing-tests/vitest.lo3.config.ts --coverage --exclude software-testing-tests/tests/performance.test.ts",
+    "mutate:lo3": "node software-testing-tests/tests/mutate.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/nunito": "^5.3.0",
+    "@fontsource/caveat": "^5.3.0",
+    "@fontsource/lilita-one": "^5.3.0",
+    "@phosphor-icons/react": "^2.1.10",
+    "@supabase/supabase-js": "^2.117.2",
+    "html-to-image": "^1.11.13",
+    "jszip": "^3.10.2",
+    "katex": "^0.16.47",
+    "kokoro-js": "^1.2.1",
+    "motion": "^13.5.1",
+    "pdfjs-dist": "^6.3.289",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "react-router": "^8.4.0",
+    "zustand": "^5.0.15"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/node": "^26.6.3",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.1",
+    "@vitest/coverage-v8": "^5.0.2",
+    "playwright": "^1.65.1",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.1",
+    "vitest": "^5.0.2"
+  }
+}

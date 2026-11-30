@@ -1,0 +1,167 @@
+{
+  "recordedAt": "2026-11-24T13:11:58.645Z",
+  "detected": 13,
+  "total": 20,
+  "results": [
+    {
+      "id": "M1",
+      "change": "change comparison",
+      "file": "src/lib/progress.ts",
+      "from": "while (xpForLevel(level + 1) <= xp)",
+      "to": "while (xpForLevel(level + 1) < xp)",
+      "result": "detected"
+    },
+    {
+      "id": "M2",
+      "change": "change number",
+      "file": "src/lib/progress.ts",
+      "from": "return 50 * level * (level - 1)",
+      "to": "return 50 * level * (level - 2)",
+      "result": "detected"
+    },
+    {
+      "id": "M3",
+      "change": "change maths",
+      "file": "src/lib/progress.ts",
+      "from": "return 50 * level * (level - 1)",
+      "to": "return 50 * level * (level + 1)",
+      "result": "detected"
+    },
+    {
+      "id": "M4",
+      "change": "change number",
+      "file": "src/lib/progress.ts",
+      "from": "export const XP_BOOST = 2",
+      "to": "export const XP_BOOST = 3",
+      "result": "detected"
+    },
+    {
+      "id": "M5",
+      "change": "change maths",
+      "file": "src/lib/progress.ts",
+      "from": "xp: profile.xp + amount,",
+      "to": "xp: profile.xp + amount * 2,",
+      "result": "detected"
+    },
+    {
+      "id": "M6",
+      "change": "change comparison",
+      "file": "src/lib/progress.ts",
+      "from": "if (availableXp(profile) < item.price)",
+      "to": "if (availableXp(profile) <= item.price)",
+      "result": "detected"
+    },
+    {
+      "id": "M7",
+      "change": "change variable",
+      "file": "src/lib/progress.ts",
+      "from": "if (item.unlocked) throw",
+      "to": "if (item.owned) throw",
+      "result": "detected"
+    },
+    {
+      "id": "M8",
+      "change": "change maths",
+      "file": "src/lib/progress.ts",
+      "from": "spentXp: (profile.spentXp ?? 0) + item.price",
+      "to": "spentXp: (profile.spentXp ?? 0) - item.price",
+      "result": "detected"
+    },
+    {
+      "id": "M9",
+      "change": "change maths",
+      "file": "src/lib/progress.ts",
+      "from": "Math.max(0, profile.xp - (profile.spentXp ?? 0))",
+      "to": "Math.max(0, profile.xp + (profile.spentXp ?? 0))",
+      "result": "detected"
+    },
+    {
+      "id": "M10",
+      "change": "change number",
+      "file": "src/lib/progress.ts",
+      "from": "  egg: 60,",
+      "to": "  egg: 50,",
+      "result": "detected"
+    },
+    {
+      "id": "M11",
+      "change": "change number",
+      "file": "src/lib/progress.ts",
+      "from": "requirement: 'Reach a 3-day streak', test: (p) => p.longestStreak >= 3",
+      "to": "requirement: 'Reach a 3-day streak', test: (p) => p.longestStreak >= 4",
+      "result": "detected"
+    },
+    {
+      "id": "M12",
+      "change": "change comparison",
+      "file": "src/lib/progress.ts",
+      "from": "requirement: 'Reach level 3', test: (p) => levelFromXp(p.xp) >= 3",
+      "to": "requirement: 'Reach level 3', test: (p) => levelFromXp(p.xp) > 3",
+      "result": "NOT detected"
+    },
+    {
+      "id": "M13",
+      "change": "change number",
+      "file": "src/store/app.ts",
+      "from": "repo.awardXp(Math.min(xp, 400)",
+      "to": "repo.awardXp(Math.min(xp, 401)",
+      "result": "detected"
+    },
+    {
+      "id": "M14",
+      "change": "change comparison",
+      "file": "src/store/app.ts",
+      "from": "if (!profile || xp <= 0) return null",
+      "to": "if (!profile || xp < 0) return null",
+      "result": "NOT detected"
+    },
+    {
+      "id": "M15",
+      "change": "change comparison",
+      "file": "src/lib/extraNotes.ts",
+      "from": "if (combined.length > NOTES_LIMIT)",
+      "to": "if (combined.length >= NOTES_LIMIT)",
+      "result": "NOT detected"
+    },
+    {
+      "id": "M16",
+      "change": "change number",
+      "file": "src/lib/extraNotes.ts",
+      "from": "export const NOTES_LIMIT = 60_000",
+      "to": "export const NOTES_LIMIT = 59_999",
+      "result": "detected"
+    },
+    {
+      "id": "M17",
+      "change": "change number",
+      "file": "src/lib/cook.ts",
+      "from": "notes: notes.slice(0, 60_000)",
+      "to": "notes: notes.slice(0, 60_001)",
+      "result": "NOT detected"
+    },
+    {
+      "id": "M18",
+      "change": "delete line",
+      "file": "src/lib/repo/localRepo.ts",
+      "from": "    localStorage.setItem(KEY, JSON.stringify(next))\n",
+      "to": "\n",
+      "result": "NOT detected"
+    },
+    {
+      "id": "M19",
+      "change": "change maths",
+      "file": "src/lib/repo/localRepo.ts",
+      "from": "this.store.xpByDate[date] = before + amount",
+      "to": "this.store.xpByDate[date] = amount",
+      "result": "NOT detected"
+    },
+    {
+      "id": "M20",
+      "change": "delete line",
+      "file": "src/lib/repo/localRepo.ts",
+      "from": "    this.store.profile = buyIngredient(this.store.profile, id)\n    this.save()\n",
+      "to": "    this.store.profile = buyIngredient(this.store.profile, id)\n",
+      "result": "NOT detected"
+    }
+  ]
+}

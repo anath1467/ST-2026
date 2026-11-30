@@ -1,0 +1,13 @@
+
+ RUN  v5.0.2 C:/Ashish Work/noodle-software-testing
+
+ ✓ submission-support/tests/purchases.test.ts (10 tests) 13ms
+ ✓ submission-support/tests/xp-levels.test.ts (15 tests) 8ms
+ ✓ submission-support/tests/saving.test.ts (11 tests) 34ms
+
+ Test Files  3 passed (3)
+      Tests  33 passed | 3 expected fail (36)
+   Start at  13:11:10
+   Duration  538ms (import 46%, transform 43%, tests 8%, worker 3%)
+
+JSON report written to C:/Ashish Work/noodle-software-testing/.tmp/lo3-final-runs/2026-11-24T13-11-09-589Z/vitest-results.json

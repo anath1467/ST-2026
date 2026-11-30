@@ -1,0 +1,515 @@
+@import 'tailwindcss';
+@import './themes.css';
+
+@theme {
+  --font-display: 'Lilita One', 'Nunito Variable', system-ui, sans-serif;
+  --font-sans: 'Nunito Variable', system-ui, sans-serif;
+  --font-hand: 'Caveat', 'Segoe Print', cursive;
+  /* The wordmark keeps its own face whatever the theme does to the headings. */
+  --font-brand: 'Lilita One', 'Nunito Variable', system-ui, sans-serif;
+
+  --color-bg: var(--bg);
+  --color-bg-deep: var(--bg-deep);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-text: var(--text);
+  --color-soft: var(--text-soft);
+  --color-broth: var(--broth);
+  --color-broth-lip: var(--broth-lip);
+  --color-sky: var(--sky);
+  --color-sky-lip: var(--sky-lip);
+  --color-lantern: var(--lantern);
+  --color-sakura: var(--sakura);
+  --color-good: var(--good);
+  --color-good-soft: var(--good-soft);
+  --color-bad: var(--bad);
+  --color-bad-soft: var(--bad-soft);
+  --color-on-accent: var(--on-accent);
+  --color-accent-text: var(--accent-text);
+
+  /* Shape comes from the theme in use (see themes.css), so these are what Classic Noodle looks like. */
+  --radius-small: 12px;
+  --radius-control: 16px;
+  --radius-panel: 24px;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+:root,
+:root[data-theme='night'] {
+  color-scheme: dark;
+  --bg: #171a38;
+  --bg-deep: #11132b;
+  --surface: #232750;
+  --surface-2: #2e3366;
+  --line: #0b0c22;
+  --text: #fff4de;
+  --text-soft: #c4bfe3;
+  --broth: #ffc94a;
+  --broth-lip: #c98f1f;
+  --sky: #8cc0eb;
+  --sky-lip: #4f86b8;
+  --lantern: #ff7a45;
+  --sakura: #ff7eb6;
+  --good: #5be0a6;
+  --good-soft: #1f4a47;
+  --bad: #ff6b6b;
+  --bad-soft: #4d2440;
+  --on-accent: #1a1530;
+  --accent-text: #ffc94a;
+  --wordmark-shadow: var(--line);
+  --glow: rgba(255, 60, 180, 0.2);
+  --glow-2: rgba(80, 230, 255, 0.12);
+  --dots: rgba(196, 191, 227, 0.09);
+}
+
+:root[data-theme='day'] {
+  color-scheme: light;
+  --bg: #fff9d2;
+  --bg-deep: #ffefb8;
+  --surface: #fffdf5;
+  --surface-2: #ffebcc;
+  --line: #1a3a5c;
+  --text: #1a3a5c;
+  --text-soft: #3a6a9a;
+  --broth: #ffc94a;
+  --broth-lip: #c98f1f;
+  --sky: #8cc0eb;
+  --sky-lip: #4f86b8;
+  --lantern: #f0642c;
+  --sakura: #e0528f;
+  --good: #23a36b;
+  --good-soft: #d9f5e6;
+  --bad: #d9483b;
+  --bad-soft: #fde3df;
+  --on-accent: #1a3a5c;
+  --accent-text: #a8480c;
+  --wordmark-shadow: #8cc0eb;
+  --glow: rgba(140, 192, 235, 0.35);
+  --glow-2: rgba(255, 126, 182, 0.14);
+  --dots: rgba(90, 159, 212, 0.18);
+}
+
+/* What a theme can change besides colour. Classic Noodle is these values. A theme sets only the ones it differs in
+   (themes.css), and the shadows below are worked out again wherever a theme is applied. */
+:root {
+  --bw: 2.5px;
+  /* How far buttons and cards sit off the page. 0 is flat. */
+  --depth: 5px;
+  /* Blur of those shadows. 0 is the hard cartoon edge. */
+  --soft: 0px;
+  --shadow-colour: var(--line);
+  --panel-bg: var(--surface);
+  --panel-filter: none;
+  --header-bg: color-mix(in srgb, var(--bg) 90%, transparent);
+  --header-filter: blur(4px);
+}
+:root,
+[data-skin] {
+  /* Sideways reach of the shadow. A soft theme sets it to 0 so its shadow falls straight down. */
+  --depth-x: var(--depth);
+  --sh-offset-l: var(--depth-x) var(--depth) var(--soft) var(--shadow-colour);
+  --sh-offset-m: calc(var(--depth-x) * 0.8) calc(var(--depth) * 0.8) var(--soft) var(--shadow-colour);
+  --sh-offset-s: calc(var(--depth-x) * 0.6) calc(var(--depth) * 0.6) var(--soft) var(--shadow-colour);
+  --sh-lift-l: 0 var(--depth) var(--soft) var(--shadow-colour);
+  --sh-lift-m: 0 calc(var(--depth) * 0.8) var(--soft) var(--shadow-colour);
+  --sh-lift-s: 0 calc(var(--depth) * 0.6) var(--soft) var(--shadow-colour);
+  --sh-press: 0 calc(var(--depth) * 0.2) var(--soft) var(--shadow-colour);
+}
+
+html {
+  background: var(--bg);
+  /* Never let one wide element widen the page: on phones that pushes the fixed nav off screen. */
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s var(--ease-out-expo);
+}
+
+/* Night sky: neon glows and a faint dot grid, fixed so scrolling stays cheap. The rainy city is CityRain. */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(60rem 30rem at 85% -10%, var(--glow), transparent 70%),
+    radial-gradient(50rem 28rem at 5% 105%, var(--glow-2), transparent 70%),
+    radial-gradient(circle, var(--dots) 1.5px, transparent 1.5px) 0 0 / 28px 28px;
+}
+
+/* Reading and display aids (Settings, Accessibility). Each is a data attribute set by lib/accessibility.ts. Sizes in
+   the app are in rem, so scaling the root scales the whole page, header and buttons included. */
+:root[data-text-size='large'] {
+  font-size: 125%;
+}
+:root[data-text-size='xlarge'] {
+  font-size: 150%;
+}
+/* More space between letters, words and lines, as WCAG 1.4.12 asks to be possible. Dyslexia mode below has its own
+   spacing and comes after, so it wins when both are on. */
+:root[data-spacing='wide'] body {
+  line-height: 1.7;
+  letter-spacing: 0.05em;
+  word-spacing: 0.12em;
+}
+:root[data-spacing='wide'] :is(p, li, label, dd, textarea, .field, summary) {
+  line-height: 1.7;
+}
+/* The top bar is a single fixed-height row, so like dyslexia mode it keeps its normal spacing. */
+:root[data-spacing='wide'] .app-header {
+  letter-spacing: 0;
+  word-spacing: normal;
+}
+/* Solid cards and bars: the same colours, with no glass or blur, so nothing behind a card (a wallpaper, rain) shows
+   through the words on it. */
+:root[data-solid='on'][data-skin] {
+  --panel-bg: var(--surface);
+  --panel-filter: none;
+  --header-bg: var(--bg);
+  --header-filter: none;
+  --tabbar-bg: var(--bg-deep);
+}
+
+/* Dyslexia-friendly reading (Settings). The font comes from the CDN in lib/dyslexia.ts. Wider letters and words,
+   more space between lines, no italics, and the handwriting face is swapped out since cursive is the hardest to read. */
+:root[data-dyslexia='on'] {
+  --font-sans: 'OpenDyslexic', 'Nunito Variable', system-ui, sans-serif;
+  --font-display: 'OpenDyslexic', 'Nunito Variable', system-ui, sans-serif;
+  --font-hand: 'OpenDyslexic', 'Nunito Variable', system-ui, sans-serif;
+  --font-brand: 'OpenDyslexic', 'Nunito Variable', system-ui, sans-serif;
+}
+:root[data-dyslexia='on'] body {
+  line-height: 1.8;
+  letter-spacing: 0.04em;
+  word-spacing: 0.16em;
+}
+:root[data-dyslexia='on'] :is(p, li, label, dd, textarea, .field, summary) {
+  line-height: 1.8;
+}
+:root[data-dyslexia='on'] :is(h1, h2, h3, h4) {
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+}
+:root[data-dyslexia='on'] :is(em, i, cite) {
+  font-style: normal;
+  font-weight: 700;
+}
+/* The header is one fixed-height row of short labels beside the logo and badges, and it has to fit at 100% zoom.
+   The extra letter and word spacing helps sentences but only widens these labels, so it is taken off here, the links
+   get a little less padding, and the logo keeps its own face, since it is a picture of the name and not text to read. */
+:root[data-dyslexia='on'] .app-header {
+  --font-brand: 'Lilita One', 'Nunito Variable', system-ui, sans-serif;
+  letter-spacing: 0;
+  word-spacing: normal;
+}
+:root[data-dyslexia='on'] .app-header nav a {
+  padding-inline: 0.55rem;
+  font-size: 0.9375rem;
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+}
+
+::selection {
+  background: var(--broth);
+  color: var(--on-accent);
+}
+
+:focus-visible {
+  outline: 3px solid var(--sky);
+  outline-offset: 3px;
+  border-radius: var(--radius-small);
+}
+/* A thicker outline in the text colour, which stands out from the page in every theme, and a ring of page colour so
+   it also shows on a button or card of its own colour. */
+:root[data-focus='strong'] :focus-visible {
+  outline: 5px solid var(--text);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px var(--bg);
+}
+
+/* Buttons and form fields at least 44px tall. Things placed by position, like the targets in Target Practice, keep
+   the size they were drawn at. */
+:root[data-targets='large'] :is(button, summary, select, input:not([type='checkbox'], [type='radio'], [type='range'], [type='hidden'])):not(.absolute, .fixed),
+:root[data-targets='large'] a[href].inline-flex {
+  min-height: 44px;
+}
+:root[data-targets='large'] :is(button, a[href].inline-flex):not(.absolute, .fixed) {
+  min-width: 44px;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--surface-2) transparent;
+}
+
+input,
+textarea {
+  caret-color: var(--broth);
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* The top bar and the phone tab bar. A theme can restyle them through these variables. */
+.app-header {
+  background: var(--header-bg);
+  -webkit-backdrop-filter: var(--header-filter);
+  backdrop-filter: var(--header-filter);
+}
+.app-tabbar {
+  background: var(--tabbar-bg, var(--bg-deep));
+}
+
+@layer components {
+  .panel {
+    background: var(--panel-bg);
+    -webkit-backdrop-filter: var(--panel-filter);
+    backdrop-filter: var(--panel-filter);
+    border: var(--bw) solid var(--line);
+    border-radius: var(--radius-panel);
+    box-shadow: var(--sh-offset-l);
+  }
+
+  .inset {
+    background: var(--surface-2);
+    border: var(--bw) solid var(--line);
+    border-radius: var(--radius-control);
+  }
+
+  .field {
+    width: 100%;
+    background: var(--surface-2);
+    color: var(--text);
+    border: var(--bw) solid var(--line);
+    border-radius: var(--radius-control);
+    padding: 0.8rem 1rem;
+    font: inherit;
+    line-height: 1.6;
+    transition:
+      border-color 0.15s,
+      box-shadow 0.15s;
+  }
+  .field::placeholder {
+    color: var(--text-soft);
+    opacity: 0.85;
+  }
+  .field:focus {
+    outline: none;
+    border-color: var(--sky);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--sky) 35%, transparent);
+  }
+}
+
+/* Cooking loader scenes (RamenScene). Origins are in SVG user units. */
+.ramen * {
+  transform-box: view-box;
+  transform-origin: 0 0;
+}
+.ramen-steam {
+  opacity: 0.5;
+  animation: ramen-steam 1.8s ease-out infinite both;
+}
+@keyframes ramen-steam {
+  0% { opacity: 0; transform: translateY(6px); }
+  35% { opacity: 0.7; }
+  100% { opacity: 0; transform: translateY(-22px); }
+}
+.ramen-swirl { animation: ramen-swirl 1s linear infinite; }
+@keyframes ramen-swirl { to { stroke-dashoffset: var(--dash); } }
+.ramen-stir-x { animation: ramen-stir-x 0.8s ease-in-out infinite alternate; }
+.ramen-stir-y { animation: ramen-stir-y 0.8s ease-in-out -0.4s infinite alternate; }
+@keyframes ramen-stir-x { from { transform: translateX(-16px); } to { transform: translateX(16px); } }
+@keyframes ramen-stir-y { from { transform: translateY(-4px); } to { transform: translateY(4px); } }
+.ramen-suck { animation: ramen-suck 0.45s linear infinite; }
+.ramen-wiggle {
+  transform-origin: 100px 91px;
+  animation: ramen-wiggle 0.5s ease-in-out infinite alternate;
+}
+@keyframes ramen-wiggle { from { transform: skewX(-6deg); } to { transform: skewX(6deg); } }
+.ramen-ripple {
+  transform-origin: 100px 92px;
+  opacity: 0;
+  animation: ramen-ripple 0.9s ease-out infinite both;
+}
+@keyframes ramen-ripple {
+  0% { opacity: 0.8; transform: scale(0.25); }
+  100% { opacity: 0; transform: scale(1.4); }
+}
+@keyframes ramen-suck { to { transform: translateY(-16px); } }
+.ramen-chomp {
+  transform-origin: 100px 28px;
+  animation: ramen-chomp 0.45s ease-in-out infinite;
+}
+@keyframes ramen-chomp {
+  0%, 100% { transform: none; }
+  40% { transform: translateY(-4px) scale(1.07, 0.95); }
+  70% { transform: translateY(1px) scale(0.98, 1.03); }
+}
+.ramen-blink { animation: ramen-blink 0.6s steps(2, jump-none) infinite; }
+@keyframes ramen-blink { 50% { opacity: 0; } }
+.ramen-flicker { animation: ramen-flicker 0.35s ease-in-out infinite alternate; }
+@keyframes ramen-flicker { to { transform: scale(0.85, 0.72); } }
+.ramen-rattle {
+  transform-origin: 100px 68px;
+  animation: ramen-rattle 0.9s ease-in-out infinite;
+}
+@keyframes ramen-rattle {
+  0%, 45%, 100% { transform: none; }
+  15% { transform: translateY(-6px) rotate(-3deg); }
+  30% { transform: translateY(-2px) rotate(2deg); }
+}
+.ramen-dangle { animation: ramen-dangle 1.2s ease-in-out infinite alternate; }
+@keyframes ramen-dangle { from { transform: rotate(-8deg); } to { transform: rotate(8deg); } }
+.ramen-puff-l,
+.ramen-puff-r { animation: ramen-puff-l 1.4s ease-out infinite both; }
+.ramen-puff-r { animation-name: ramen-puff-r; }
+@keyframes ramen-puff-l {
+  0% { opacity: 0; transform: scale(0.4); }
+  30% { opacity: 0.7; }
+  100% { opacity: 0; transform: translate(-16px, -26px) scale(1.5); }
+}
+@keyframes ramen-puff-r {
+  0% { opacity: 0; transform: scale(0.4); }
+  30% { opacity: 0.7; }
+  100% { opacity: 0; transform: translate(16px, -26px) scale(1.5); }
+}
+.ramen-drop { animation: ramen-drop 4.2s infinite both; }
+@keyframes ramen-drop {
+  0% { opacity: 0; transform: translateY(-110px); animation-timing-function: ease-in; }
+  6% { opacity: 1; }
+  20% { transform: translateY(0) scale(1.15, 0.8); animation-timing-function: ease-out; }
+  26% { transform: translateY(-8px); animation-timing-function: ease-in; }
+  32% { transform: translateY(0); }
+  88% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(0); }
+}
+.ramen-toss {
+  transform-origin: 180px 72px;
+  animation: ramen-toss 1.4s ease-in-out infinite;
+}
+@keyframes ramen-toss {
+  0%, 70%, 100% { transform: none; }
+  35% { transform: rotate(-5deg); }
+  50% { transform: rotate(8deg); }
+}
+.ramen-hop {
+  transform-origin: 90px 80px;
+  animation: ramen-hop 1.4s infinite;
+}
+@keyframes ramen-hop {
+  0%, 46% { transform: none; animation-timing-function: ease-out; }
+  64% { transform: translateY(-36px) rotate(-8deg); animation-timing-function: ease-in; }
+  80% { transform: translateY(0) scale(1.06, 0.9); }
+  90%, 100% { transform: none; }
+}
+.ramen-drip { animation: ramen-drip 0.75s ease-in infinite both; }
+@keyframes ramen-drip {
+  0% { opacity: 0; transform: translateY(0); }
+  20% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(30px); }
+}
+
+/* Noodly the kung fu master (Noodly.tsx). Origins are in SVG user units. */
+.noodly * {
+  transform-box: view-box;
+}
+.noodly-breathe {
+  transform-origin: 50px 124px;
+  animation: noodly-breathe 2.6s ease-in-out infinite alternate;
+}
+@keyframes noodly-breathe { to { transform: scale(1, 1.02); } }
+.noodly-tails {
+  transform-origin: 69px 24px;
+  animation: noodly-sway 1.3s ease-in-out infinite alternate;
+}
+@keyframes noodly-sway {
+  from { transform: rotate(-7deg); }
+  to { transform: rotate(9deg); }
+}
+.noodly-stache {
+  transform-origin: 50px 41px;
+  animation: noodly-drift 2.2s ease-in-out infinite alternate;
+}
+.noodly-beard {
+  transform-origin: 50px 50px;
+  animation: noodly-drift 2.8s ease-in-out -1s infinite alternate;
+}
+@keyframes noodly-drift {
+  from { transform: rotate(-3deg); }
+  to { transform: rotate(3deg); }
+}
+.noodly-blink {
+  transform-origin: 50px 34px;
+  animation: noodly-blink 4.5s infinite;
+}
+@keyframes noodly-blink {
+  0%, 94%, 100% { transform: none; }
+  97% { transform: scaleY(0.12); }
+}
+.noodly-stroke {
+  transform-origin: 62px 54px;
+  animation: noodly-stroke 0.7s ease-in-out infinite alternate;
+}
+@keyframes noodly-stroke {
+  from { transform: rotate(-7deg) translateY(-1px); }
+  to { transform: rotate(7deg) translateY(2px); }
+}
+
+/* Set by App from the device setting and the in-app animations switch. */
+:root[data-motion='reduce'] .ramen * {
+  animation: none !important;
+}
+:root[data-motion='reduce'] *,
+:root[data-motion='reduce'] *::before,
+:root[data-motion='reduce'] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  scroll-behavior: auto !important;
+}
+
+/* Music player: dancing bars and the thick round-ended sliders. */
+@keyframes eq {
+  0%, 100% { transform: scaleY(0.3); }
+  50% { transform: scaleY(1); }
+}
+.eq-bar {
+  height: 100%;
+  transform-origin: bottom;
+  animation: eq 0.9s ease-in-out infinite;
+}
+.slider {
+  background: var(--surface-2);
+  outline-offset: 4px;
+}
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: var(--sky);
+  border: var(--bw) solid var(--line);
+}
+.slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: var(--sky);
+  border: var(--bw) solid var(--line);
+}
+.slider::-moz-range-track {
+  background: transparent;
+}

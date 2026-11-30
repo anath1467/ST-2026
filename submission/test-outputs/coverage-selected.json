@@ -1,0 +1,190 @@
+{
+  "recordedAt": "2026-11-24T13:11:27.639Z",
+  "targets": {
+    "statements": 70,
+    "branches": 55
+  },
+  "measured": {
+    "statements": 83.49514563106796,
+    "branches": 60.60606060606061
+  },
+  "targetsMet": true,
+  "total": {
+    "s": 103,
+    "sHit": 86,
+    "b": 66,
+    "bHit": 40
+  },
+  "rows": [
+    {
+      "file": "src/lib/progress.ts",
+      "name": "availableXp",
+      "statements": "2/2",
+      "branches": "1/2",
+      "missedBranchLines": [
+        45
+      ]
+    },
+    {
+      "file": "src/lib/progress.ts",
+      "name": "xpForLevel",
+      "statements": "1/1",
+      "branches": "0/0",
+      "missedBranchLines": []
+    },
+    {
+      "file": "src/lib/progress.ts",
+      "name": "levelFromXp",
+      "statements": "4/4",
+      "branches": "0/0",
+      "missedBranchLines": []
+    },
+    {
+      "file": "src/lib/progress.ts",
+      "name": "applyXp",
+      "statements": "4/7",
+      "branches": "8/16",
+      "missedBranchLines": [
+        93,
+        92,
+        94,
+        102,
+        103,
+        104
+      ]
+    },
+    {
+      "file": "src/lib/progress.ts",
+      "name": "ingredients",
+      "statements": "5/5",
+      "branches": "3/4",
+      "missedBranchLines": [
+        153
+      ]
+    },
+    {
+      "file": "src/lib/progress.ts",
+      "name": "buyIngredient",
+      "statements": "8/9",
+      "branches": "7/10",
+      "missedBranchLines": [
+        164,
+        167
+      ]
+    },
+    {
+      "file": "src/lib/extraNotes.ts",
+      "name": "appendNotes",
+      "statements": "5/7",
+      "branches": "2/4",
+      "missedBranchLines": [
+        6,
+        8
+      ]
+    },
+    {
+      "file": "src/lib/repo/localRepo.ts",
+      "name": "load",
+      "statements": "6/6",
+      "branches": "2/2",
+      "missedBranchLines": []
+    },
+    {
+      "file": "src/lib/repo/localRepo.ts",
+      "name": "save",
+      "statements": "2/2",
+      "branches": "0/0",
+      "missedBranchLines": []
+    },
+    {
+      "file": "src/lib/repo/localRepo.ts",
+      "name": "getProfile",
+      "statements": "1/1",
+      "branches": "0/0",
+      "missedBranchLines": []
+    },
+    {
+      "file": "src/lib/repo/localRepo.ts",
+      "name": "updateProfile",
+      "statements": "0/3",
+      "branches": "0/0",
+      "missedBranchLines": []
+    },
+    {
+      "file": "src/lib/repo/localRepo.ts",
+      "name": "awardXp",
+      "statements": "5/5",
+      "branches": "2/2",
+      "missedBranchLines": []
+    },
+    {
+      "file": "src/lib/repo/localRepo.ts",
+      "name": "buyIngredient",
+      "statements": "0/3",
+      "branches": "0/0",
+      "missedBranchLines": []
+    },
+    {
+      "file": "src/lib/repo/localRepo.ts",
+      "name": "getSet",
+      "statements": "3/3",
+      "branches": "1/2",
+      "missedBranchLines": [
+        132
+      ]
+    },
+    {
+      "file": "src/lib/repo/localRepo.ts",
+      "name": "listSets",
+      "statements": "2/2",
+      "branches": "0/0",
+      "missedBranchLines": []
+    },
+    {
+      "file": "src/lib/repo/localRepo.ts",
+      "name": "createSet",
+      "statements": "5/5",
+      "branches": "4/4",
+      "missedBranchLines": []
+    },
+    {
+      "file": "src/lib/repo/localRepo.ts",
+      "name": "appendNotes",
+      "statements": "8/10",
+      "branches": "1/4",
+      "missedBranchLines": [
+        159,
+        161
+      ]
+    },
+    {
+      "file": "src/lib/repo/localRepo.ts",
+      "name": "listGenerations",
+      "statements": "7/8",
+      "branches": "3/6",
+      "missedBranchLines": [
+        170,
+        172
+      ]
+    },
+    {
+      "file": "src/lib/repo/localRepo.ts",
+      "name": "saveGeneration",
+      "statements": "9/10",
+      "branches": "1/4",
+      "missedBranchLines": [
+        180,
+        183
+      ]
+    },
+    {
+      "file": "src/store/app.ts",
+      "name": "award",
+      "statements": "9/10",
+      "branches": "5/6",
+      "missedBranchLines": [
+        112
+      ]
+    }
+  ]
+}

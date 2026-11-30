@@ -1,0 +1,879 @@
+{
+  "manifest": {
+    "startedAt": "2026-11-24T13:11:09.589Z",
+    "command": "npm run test:lo3:final",
+    "testCommand": "node node_modules/vitest/vitest.mjs run --config submission-support/vitest.lo3.config.ts",
+    "nodeExecutable": "C:\\Program Files\\nodejs\\node.exe",
+    "revision": "73f9d4a9d13a585714388668d746dd5c579d6fdd",
+    "workingTree": "[13 deleted local tooling paths omitted from this submission copy]\n M .gitignore\n D DESIGN.md\n D GOOGLE_AUTH_SETUP.md\n M README.md\n D atmosphere-preview.html\n M package-lock.json\n M package.json\n D public/music/alex-morgan-jazz-study-study-music-564266.mp3\n D public/music/atlasaudio-light-room-study-music-602059.mp3\n D public/music/leberch-study-580088.mp3\n D public/music/the_mountain-cosmic-study-143288.mp3\n D public/music/the_mountain-study-music-602501.mp3\n D readme.pdf\n D resume-noodle-long/main.tex\n D resume-noodle/main.tex\n D scripts/benchmark-elm.mjs\n D scripts/cosmetics-sql.mjs\n D scripts/test-noodler-count.mjs\n D server/admin.test.ts\n D server/allowance.test.ts\n D server/budget.test.ts\n D server/exam.test.ts\n D server/examSteps.test.ts\n D server/guard.test.ts\n D server/normalize.test.ts\n D server/pictures.test.ts\n D server/polish.test.ts\n D server/pricing.test.ts\n D server/provider.test.ts\n D server/tutor.test.ts\n D server/tutorWatch.test.ts\n D shared/exam.test.ts\n D shared/markup.test.ts\n D shared/sanitize.test.ts\n D src/components/FriendsPanel.test.tsx\n D src/components/GroupsPanel.test.tsx\n D src/components/InviteFriends.test.tsx\n D src/components/RequireReady.test.tsx\n D src/components/UntangleBoard.test.tsx\n M src/components/Whiteboard.tsx\n D src/components/wallpapers/shop.test.ts\n D src/lib/accessibility.test.ts\n D src/lib/accountSync.test.ts\n D src/lib/adminSlides.test.ts\n D src/lib/anki.test.ts\n D src/lib/answerKey.test.ts\n D src/lib/boardView.test.ts\n M src/lib/boardView.ts\n D src/lib/cheatCost.test.ts\n D src/lib/cheatFormat.test.ts\n D src/lib/cheatsheet.test.ts\n D src/lib/cosmetics.test.ts\n D src/lib/courses.test.ts\n D src/lib/dyslexia.test.ts\n D src/lib/examLatex.corpus.ts\n D src/lib/examLatex.test.ts\n D src/lib/examPaper.test.ts\n D src/lib/examWriter.test.ts\n D src/lib/extraNotes.test.ts\n D src/lib/extract.test.ts\n D src/lib/fusion.test.ts\n D src/lib/googleAuth.test.ts\n D src/lib/guestDevice.test.ts\n D src/lib/id3.test.ts\n D src/lib/ink.test.ts\n M src/lib/ink.ts\n D src/lib/jeopardy.test.ts\n D src/lib/liveInvites.test.ts\n D src/lib/music.test.ts\n D src/lib/peerReview.test.ts\n D src/lib/player.test.ts\n D src/lib/playlist.test.ts\n D src/lib/progress.test.ts\n D src/lib/readPictures.test.ts\n D src/lib/relevance.test.ts\n D src/lib/repo/extraNotes.test.ts\n D src/lib/repo/supabaseRepo.test.ts\n D src/lib/reviewHistory.test.ts\n D src/lib/soundPacks.test.ts\n D src/lib/sources.test.ts\n D src/lib/spotify.test.ts\n D src/lib/temporary.test.ts\n D src/lib/themes.test.ts\n D src/lib/tutorBoardSync.test.ts\n D src/lib/tutorBoards.test.ts\n D src/lib/tutorImage.test.ts\n D src/lib/tutorText.test.ts\n D src/lib/tutorWork.test.ts\n D src/pages/SettingsPage.test.tsx\n D src/pages/SocialPage.test.tsx\n D src/store/app.test.ts\n D src/store/settings.test.ts\n D src/store/tutor.test.ts\n M supabase/migrations/20260930000002_lecture_rooms.sql\n M supabase/migrations/20261015000009_guest_device_allowance.sql\n M supabase/migrations/20261027000000_signed_in_lifetime_allowance.sql\n M vercel.json\n M vite.config.ts\n?? .env.example\n?? coursework/\n?? lectures/\n?? submission-support/\n?? submission/",
+    "node": "v24.15.0",
+    "vitest": "5.0.2",
+    "platform": "win32",
+    "architecture": "x64",
+    "osRelease": "10.0.26200",
+    "timeZone": "Europe/London",
+    "environment": {
+      "LO3_RESULTS_DIR": ".tmp/lo3-final-runs/2026-11-24T13-11-09-589Z",
+      "TEMP": "C:\\Ashish Work\\noodle-software-testing\\.tmp",
+      "TMP": "C:\\Ashish Work\\noodle-software-testing\\.tmp",
+      "privacySetupComplete": false
+    },
+    "scope": "The three files selected by submission-support/vitest.lo3.config.ts.",
+    "note": "HEAD plus working changes. Source hashes are in final-run.json.",
+    "completedAt": "2026-11-24T13:11:11.072Z",
+    "exitCode": 0,
+    "sourceUnchangedDuringRun": true,
+    "counts": {
+      "passed": 33,
+      "expectedFailures": 3,
+      "unexpectedFailures": 0,
+      "unexpectedPasses": 0,
+      "skipped": 0,
+      "todo": 0,
+      "other": 0,
+      "total": 36
+    },
+    "runnerCounts": {
+      "total": 36,
+      "passed": 36,
+      "failed": 0,
+      "pending": 0,
+      "todo": 0
+    }
+  },
+  "outcomes": [
+    {
+      "file": "submission-support/tests/purchases.test.ts",
+      "test": "Req 3 unit: T6 buy the egg with exactly enough XP, then try again T6: first purchase spends 60 XP once; the repeat is refused and changes nothing",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/purchases.test.ts",
+      "test": "Req 3 unit: every balance x ownership combination, each attempted twice not owned, balance below price -> refused: need 1 more",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/purchases.test.ts",
+      "test": "Req 3 unit: every balance x ownership combination, each attempted twice not owned, balance equal price -> bought",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/purchases.test.ts",
+      "test": "Req 3 unit: every balance x ownership combination, each attempted twice not owned, balance above price -> bought",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/purchases.test.ts",
+      "test": "Req 3 unit: every balance x ownership combination, each attempted twice bought, balance below price -> refused: already",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/purchases.test.ts",
+      "test": "Req 3 unit: every balance x ownership combination, each attempted twice earned free, balance below price -> refused: already",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/purchases.test.ts",
+      "test": "Req 3 unit: every balance x ownership combination, each attempted twice bought, balance equal price -> refused: already",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/purchases.test.ts",
+      "test": "Req 3 unit: every balance x ownership combination, each attempted twice earned free, balance equal price -> refused: already",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/purchases.test.ts",
+      "test": "Req 3 unit: every balance x ownership combination, each attempted twice bought, balance above price -> refused: already",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/purchases.test.ts",
+      "test": "Req 3 unit: every balance x ownership combination, each attempted twice earned free, balance above price -> refused: already",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/saving.test.ts",
+      "test": "Req 1 integration: notes and quiz survive reopening (local storage) T1: 50 characters and a fixed quiz are read back unchanged by a new repository",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/saving.test.ts",
+      "test": "Req 1 integration: notes and quiz survive reopening (local storage) 60,000 ASCII characters (upper boundary) are kept exactly",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/saving.test.ts",
+      "test": "Req 1 integration: notes and quiz survive reopening (local storage) non-English text are kept exactly",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/saving.test.ts",
+      "test": "Req 1 integration: notes and quiz survive reopening (local storage) emoji are kept exactly",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/saving.test.ts",
+      "test": "Req 1 integration: notes and quiz survive reopening (local storage) T3: adding one character to a full 60,000-character set is refused and nothing changes",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/saving.test.ts",
+      "test": "Req 4 integration: T7 storage becomes full during a save T7a: the app is ready again within 10 s, stays usable, and the previous record remains",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/saving.test.ts",
+      "test": "Req 4 integration: T7 storage becomes full during a save T7b [E1]: a save that fails must not be reported as saved",
+      "runnerStatus": "passed",
+      "expectedFailure": true,
+      "category": "expectedFailures",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/saving.test.ts",
+      "test": "Req 9 integration: start-up with damaged, blocked or wrongly shaped storage damaged JSON: the app opens and the study-set list loads",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/saving.test.ts",
+      "test": "Req 9 integration: start-up with damaged, blocked or wrongly shaped storage blocked storage: the app opens and the study-set list loads",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/saving.test.ts",
+      "test": "Req 9 integration: start-up with damaged, blocked or wrongly shaped storage [E3] valid JSON of the wrong shape: the app opens and the study-set list loads",
+      "runnerStatus": "passed",
+      "expectedFailure": true,
+      "category": "expectedFailures",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/saving.test.ts",
+      "test": "Req 9 integration: start-up with damaged, blocked or wrongly shaped storage [E4] damaged storage: the student is warned that progress will not be kept",
+      "runnerStatus": "passed",
+      "expectedFailure": true,
+      "category": "expectedFailures",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/xp-levels.test.ts",
+      "test": "Req 2 unit: level from lifetime XP (boundary values) T4/boundary: 0 XP is level 1",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/xp-levels.test.ts",
+      "test": "Req 2 unit: level from lifetime XP (boundary values) T4/boundary: 99 XP is level 1",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/xp-levels.test.ts",
+      "test": "Req 2 unit: level from lifetime XP (boundary values) T4/boundary: 100 XP is level 2",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/xp-levels.test.ts",
+      "test": "Req 2 unit: level from lifetime XP (boundary values) T4/boundary: 101 XP is level 2",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/xp-levels.test.ts",
+      "test": "Req 2 unit: level from lifetime XP (boundary values) T4/boundary: 299 XP is level 2",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/xp-levels.test.ts",
+      "test": "Req 2 unit: level from lifetime XP (boundary values) T4/boundary: 300 XP is level 3",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/xp-levels.test.ts",
+      "test": "Req 2 unit: level from lifetime XP (boundary values) T4/boundary: 301 XP is level 3",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/xp-levels.test.ts",
+      "test": "Req 2 unit: level from lifetime XP (boundary values) T4/boundary: 1499 XP is level 5",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/xp-levels.test.ts",
+      "test": "Req 2 unit: level from lifetime XP (boundary values) T4/boundary: 1500 XP is level 6",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/xp-levels.test.ts",
+      "test": "Req 2 unit: level from lifetime XP (boundary values) T4/boundary: 1501 XP is level 6",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/xp-levels.test.ts",
+      "test": "Req 2 integration: awards through the app store apply the 400 XP cap an award of 399 XP adds 399 to lifetime XP",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/xp-levels.test.ts",
+      "test": "Req 2 integration: awards through the app store apply the 400 XP cap an award of 400 XP adds 400 to lifetime XP",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/xp-levels.test.ts",
+      "test": "Req 2 integration: awards through the app store apply the 400 XP cap an award of 401 XP adds 400 to lifetime XP",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/xp-levels.test.ts",
+      "test": "Req 2 integration: awards through the app store apply the 400 XP cap user-guide example: 150 XP earned in a game is doubled to 300 and saved in full",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    },
+    {
+      "file": "submission-support/tests/xp-levels.test.ts",
+      "test": "Req 2 integration: awards through the app store apply the 400 XP cap T5: 250 XP earned in a session is doubled to 500, then capped so lifetime XP rises by 400",
+      "runnerStatus": "passed",
+      "expectedFailure": false,
+      "category": "passed",
+      "failureMessages": []
+    }
+  ],
+  "sourceHashes": {
+    "package.json": "1d3a4881e75a647f8c1ca9e4320f59459fe6c982b998dfd7ff424b6bb4f8e164",
+    "package-lock.json": "d26ae2bcd8bb56438255698393563bc38289ebfaf1d2a70c8bd3ec2ffcf942cc",
+    "tsconfig.json": "1fad61052e12bae65bd96a7686a2d758f1f707e9f1fb7b294b0da64eeed89593",
+    "vite.config.ts": "8d79bf0a94c4582a02bd861a52a9ef3e4ba7b55880366b5fc408a69da51b2dea",
+    "submission-support/vitest.lo3.config.ts": "e7e8fd3e38d829ae36d36df2467801119a578fdbfb1f396d2ee697d84b6604ff",
+    "src/App.tsx": "f053baa4f8f6dc4dda32896a25ab5302460d628a2c866a05ddcd5c454690231e",
+    "src/components/AdminCharts.tsx": "d1418cb99adc6011373f0a5bac7d5ffb26014b2f247344bccbebae9801788944",
+    "src/components/AnkiExport.tsx": "7593e07adfe78aaf90ef54978f75c9ddb2d167dd58c0bf27eabf1fd23dbe4bbb",
+    "src/components/AppShell.tsx": "8fd45b832c7e7095f1088523d45bcb50716e36dc7ceb3bf758111613992950eb",
+    "src/components/AtmospherePair.tsx": "642f683fe83d9c9a9e50d3dfd4d676c568295dd5d3cc0a2f73c271181c92e9d4",
+    "src/components/Avatar.tsx": "a4aafcf74f452199c98fd396e177cd9bbeeb55e70f583e1eb8a9bc2ffc8b6bd7",
+    "src/components/avatarArt.tsx": "5b5167a884215e78d87c290062b1628b6d48514a844d6fdd3881073807753ca7",
+    "src/components/BoardToolbar.tsx": "e4562a32f0da701f271508773ed9b6a7f2511442259e9333845b2dcb0349ec6d",
+    "src/components/Bowl.tsx": "4e5bdcf807466c2bb9ac42e373fcf3c700cec7f998a5f76141be056be5a77ab5",
+    "src/components/Button.tsx": "a407ad186f95cff682d9cff54274c32c5a0d3996edf7cfb3fa01ce23bf8ed60e",
+    "src/components/Chip.tsx": "fd61dd6499cc74873843ff184f1802e213addfd57dc988a10bab7adfb58544a5",
+    "src/components/CityRain.tsx": "0ed1ca1a184e5fbf4816f5a45c24b4610e74a57c1479b8d3de0737e61c88419b",
+    "src/components/CookingLoader.tsx": "71fec4bd0e87b2c1d7472517d57364bd46efa37f552da2b13c2c47322df045c0",
+    "src/components/Dialog.tsx": "c4166979e6a9374047a6bae35ab6fbf7b007b7a4706ed6eea49c438d5d4d0af4",
+    "src/components/ExtraNotes.tsx": "ba3c3ed23451e3d852574e365f9b121f9f4d30d0968722c468ff03bceed9ee22",
+    "src/components/FitText.tsx": "bb3362061be88d2dcc17fee617ee8a3d49aa3bbe1d7e75f16bf258299d95b48f",
+    "src/components/FriendsPanel.tsx": "fb23caaaca43cc6613be981ed5293a33c8fdbb1d164f09e20d5e6405299ea316",
+    "src/components/GroupsPanel.tsx": "ad8a061324a08a3022efcb652136a9667a27ce8d3a642d4563921a40440c9cf2",
+    "src/components/HelpLadder.tsx": "7af6a31322bc8b20cf71ed1f545dbcd02fc94368efae5b9ad5c15273a8e5ab7b",
+    "src/components/InkLayer.tsx": "c08373268189e113b9a3c6642316c32f177604d3c530a396620df0c117a4eb17",
+    "src/components/InviteFriends.tsx": "14352c8eef9895551c03234a5420ae9ec4ddeb088e787472a6b9df3c6015e964",
+    "src/components/LectureActions.tsx": "03185c51bda2e088311cb20187040dfa69fe64bc88e02cb6f18ac62d4a550da7",
+    "src/components/LecturePaper.tsx": "4470f32038e29d1f2adfd3f09f56a2f495697cfa880b1cce55a9b2ffea775692",
+    "src/components/LiveInvites.tsx": "729951da40c065a3707bfcfe47ab5cbeaa39ecaa7f4e3b37da6fa003e05026e1",
+    "src/components/Logo.tsx": "a0f24f038db56efb49ada5d484c90d33c618a670779e9a659016c1111fddb8ca",
+    "src/components/Meter.tsx": "28c1d54461fb19f86fff3a68b0ba31aca70d6a5991796a3adecc99bd86c023e8",
+    "src/components/ModeOptions.tsx": "6faf9f5eb83fa69f8bb695f8fa826743cd81e3724f201705b3e3a1fbe70be552",
+    "src/components/MusicPlayer.tsx": "e18a7daaaec81ca9566c0ec41577e0a2d3a0c2555638142f0a97b54907379731",
+    "src/components/Noodly.tsx": "1634671756bc50103fc1374811243a02cd2924dc3fdd34a030c7776f86ac635b",
+    "src/components/PeerReviewPanel.tsx": "c38f43c25fdc4771e92c1b40885f63577e4eab20f8f255c6974a2e8274d6a1af",
+    "src/components/PenPanel.tsx": "131dc17c0776f61f07e8d8d595e2918ddb4e856e2ca937e68cbe2c2e45969d84",
+    "src/components/PersonalTutor.tsx": "7e8e517cf027ef138a012f3c578417f1dbc2159ada79a5ea36d2e181f40833d7",
+    "src/components/Printout.tsx": "78818622c5f919042fa74291a38b0eb08d435457cb85595306f87daf24a9a5d3",
+    "src/components/RamenScene.tsx": "d8f6774a8504567c986a2183f8bc05f2728ae0782c219433a6743d2004a2fccd",
+    "src/components/RedeemCode.tsx": "c871b145cace45cc7cf2d0dbb922f8ce3e34c15706e2e779f275de4dccf008c6",
+    "src/components/RequireReady.tsx": "d090de5fb537b183e397794659e9e06b41fcfa155c508672489ec8b5c6e9a8a2",
+    "src/components/ReviewHeatmap.tsx": "d00d296592481588ba9a1b6a8a534da53cd26b28327a3f39689c787ccb144eea",
+    "src/components/SaveBoardDialog.tsx": "bd876a4df0a802c01306960644cbb1abc87d781925da01056db04f299240d3f7",
+    "src/components/SessionComplete.tsx": "754142c88607e1be1b5a638984e9d249835f8fbac51287e120017b52f43a2bd6",
+    "src/components/shopBits.tsx": "b30444e6d0db1ca492baf7b6c307eb6f2ab12d68282307acb319bfac1c2defaf",
+    "src/components/SignInGate.tsx": "8f7c26990530d1f58d34764367de483fe86b0890937c055c9cf1457a588a0086",
+    "src/components/SiteStats.tsx": "5126e688fd0b2ac00f9f49ce36d2b558e2de92682d1683b7894c737c620784b4",
+    "src/components/SkipLink.tsx": "004906403e724c844d9f861f8e1f8695f0c5c50a2e05190045597cea3117f120",
+    "src/components/SourceFiles.tsx": "bad9280167e016b75e6bc22c8a1c83048d202b02e9bacaf62cae916532ae61d3",
+    "src/components/SourceRefs.tsx": "071b0929af66f4cd8165a6c053adc92661e57c0c526ea1e6b6836c52a902da9e",
+    "src/components/SpotifyEmbed.tsx": "e60c8d244bef4223d639499fecc3c6b5674676a09c018309724e65102679f709",
+    "src/components/StillTangled.tsx": "dbe95e7f07e353efedc6cddf1f0435f3aca99280fdfa61eb2153b9cc9ec0ba71",
+    "src/components/SubjectField.tsx": "8501f09e08720da33f52513676e893ee8dff0f7681f9cb6ffcce088ca8b9ee58",
+    "src/components/Toaster.tsx": "7b0d9656bc2611c83addb23939ca56763d0fd114d6459d7ed69130634caa7cc7",
+    "src/components/UntangleBoard.tsx": "36f1ba23145efbdff5418594f9ddfb2bf307846427e58dffdbee710001810d4d",
+    "src/components/Wallpaper.tsx": "ab1e178e6517c571d12c5bb9ab5a8b11250240aa26054f05ddbf8810547af7ee",
+    "src/components/wallpapers/atmospheres.ts": "4f0566a40bbf4bd2a60db4ed778e0a87bced196ced80282658353dfaa49e7814",
+    "src/components/wallpapers/common.ts": "8dece9bd3d9a437a11a32fddd7d10e57e1d7d98a42bd203c85bd80f47f2c3da4",
+    "src/components/wallpapers/fuji.ts": "9dbcd5d86aed3b1759903f04be4881d440482ca0417de48882857d75de053780",
+    "src/components/wallpapers/fx1.ts": "914cd2cf95a2fdcb32948f143f9db734c4d693d3b07ce75f77165ab5dfb8566a",
+    "src/components/wallpapers/fx2.ts": "d110c23f119d04563b1c638f2125ad2831aec32c8f8614b0905917ff90b55737",
+    "src/components/wallpapers/fx3.ts": "77c37ce303e74829fe9bce25b56a60030ba2b4e17f0615928d424922682f274e",
+    "src/components/wallpapers/fx4.ts": "f0012d6d948519696c34839e264867007cf97cdcb5d75ff013856b1e0170fb14",
+    "src/components/wallpapers/kit.ts": "ae936ae85a926af39f4880234b265e60a85405634562f0d91005e1a4f2e56a0b",
+    "src/components/wallpapers/koi.ts": "21fe30d3e86fce22ed9ef08a37109292493d5ea026dba40c2fbd59d454f82a02",
+    "src/components/wallpapers/lanterns.ts": "4462f4fd074b337ede05b8eb6bbc3b697519c9f5fc71cc9e8f511ae62274370d",
+    "src/components/wallpapers/sakura.ts": "115348a81ff603cb99f5cf1da20fe323ed5c3080c00cfdf17fbe390152dd52bd",
+    "src/components/wallpapers/shop.ts": "456d2f431c052cc12fb47d5d27dc25f7ad54dbcc8330561bdb1c9330ee020918",
+    "src/components/WelcomePopup.tsx": "46603f5dbf0d81c2ce7f987751c3e778b27bbdd6ef202ca73fce5dd38fc185dd",
+    "src/components/Whiteboard.tsx": "8309f80795e90b5f3ce84c5760f4368133ddd286bca2ebd537661a97641e8a6e",
+    "src/lib/access.ts": "911bf3f7237e9f7dd1ff13127aa37b7911ca8a9ba2e7037475ee619318f731de",
+    "src/lib/accessibility.ts": "9c57a8d0eddcc531380bdd810ee3ddf7af39c3af643e6d8c30eecf1451c79c76",
+    "src/lib/accountSync.ts": "e7871f5ba9235806d588937dac84e586df0958fb83ce8310626fa1aaab5e52f0",
+    "src/lib/adminApi.ts": "2d3060c1cea3c46365b3710346693a3cff5c4bc73895d442d2eb3594b1e1cc30",
+    "src/lib/adminSlides.ts": "b1fff22652a6604f239d0745605808ca78907f50a3ffd73637baf0e917540043",
+    "src/lib/allowanceApi.ts": "14d7c254c2fc11f194f153767c3f7e86ac227ad163182101211ab21936760be5",
+    "src/lib/anki.ts": "30eae0435c3a6defd2ffff79bb876def46dd290c30d5916879be2d9a48a23c9e",
+    "src/lib/answerKey.ts": "127b34ae6cc2c5027d42bc21d55a9af33453f1e8350859561f2bf12d20b42398",
+    "src/lib/api.ts": "93ba7ef8c9e9ac1bda4c46c9e2736f63a3ef481a1614f20aae2dd3871c5a2bff",
+    "src/lib/atmospheres.ts": "707c4d266445515096d85f8375bd8d40f4f4dbf68a8065b1b001da7f913efd32",
+    "src/lib/boardExport.ts": "e1345123eb09842ad95d371b036e1d8ce71fe99d3aa6ad2f243aab3ca82aa22a",
+    "src/lib/boardView.ts": "1d9efdba1507825a8ff27153518a61cb4f16e7c2d5e7ce46409e011365c2b380",
+    "src/lib/cheatCost.ts": "b46461c5c3019efea6876a71e67928691124cc167706c1702734f2377672ad7b",
+    "src/lib/cheatFormat.ts": "75383573390b667110dfad5e0d65a1bddf06b7d5b09790695dac4fd727e8c7ce",
+    "src/lib/cheatJobs.ts": "665113ed2802ed09e0c794cafde9cd3d5398c5bf92fcf684f60fa413f5ba8ff6",
+    "src/lib/cheatsheet.ts": "723fd1c50cfaac7cac2bea33004f5c3ee583bf27e85e745d37ee85927528cc9a",
+    "src/lib/cheatsheetFit.ts": "a5754c2e7c6d5cf63a3da0d73fa99abdb07b7e09c1bc1be6ef4295eb032b8b22",
+    "src/lib/cook.ts": "f183f49dd8061dd045f36851bad233fc1fbfa0d03a6145cba29ccbe87751d48f",
+    "src/lib/cosmeticData.ts": "b22b429c2d317ee1413cd305bc51e14109293825bdeacdd1d7faf5d961a6bc26",
+    "src/lib/cosmetics.ts": "64b892bf5dbd5a2454fb3acd0156fdd4867bdb097cfcf30e7daa258bb5dbd55f",
+    "src/lib/courses.ts": "9b8eec2dc7e07aa9bb5b5b561b0383a0e2ffe7d7edd7cf6277a351e2b5f8254a",
+    "src/lib/dyslexia.ts": "7b28acfdad344534b9c6e9d68b008e15debbacf71fd8df2f32eefadee12d7412",
+    "src/lib/examPaper.ts": "2e3699239dd24b364c8d8e995f4d22dfe9d254de57d9676863e2fc3b80c89b0c",
+    "src/lib/examWriter.ts": "394a7d949cfbd9241d27ee5b1048f57b06f5e0e5621a157603e7c074d2218ca4",
+    "src/lib/exportSheets.ts": "ed30508d1a5f0fc638e8e161d3e55a4245e63f211047807b5d3e3ffd5cf11f87",
+    "src/lib/extract.ts": "00bf911ff3ce71aeb87a915fcbc80dd5bfe93ec72fa740676369e617b90df48a",
+    "src/lib/extraNotes.ts": "40f08b4d5192be34ad4b0f1fd72a139fb653aa7b993e408e3338e50c13043555",
+    "src/lib/files.ts": "f9150753cd94750f519acbbc52b5b9b60051ee9733cfa81c49058cacf585f19c",
+    "src/lib/fusion.ts": "43125057880a1c0c9bc77f95f28d5516dd2ed5756abe1b5acbab1241a43e89c6",
+    "src/lib/googleAuth.ts": "086191d3e29cc97c9259266a98225878ed78ec6f7320ab63c9f03b396a0734c2",
+    "src/lib/groupInvites.ts": "df24849184ffadc6f802944e367db2194f820976574e4fd21765697c7ad7ea3a",
+    "src/lib/guestDevice.ts": "5079de635d71b0677f5ed17a5b2303f43065f136675093642143c0648befe215",
+    "src/lib/id3.ts": "4b42ab51d777946372835659a4289b2e3d5b0770da83b268e64294cc06e38714",
+    "src/lib/ink.ts": "14df0aab2a9b6a17f4120f48bc17410e7e2cfbefced722ccd298ba9b66ce0910",
+    "src/lib/jeopardy.ts": "a0656e114cb9ea7a39f40d02e03fbcfcee1dece6ba4c0b1b8cefb342cc1e78e6",
+    "src/lib/latexCheck.ts": "4e55b884f0fdc02e7a29ffe4a06853c868282dab387e496cf0d7a82c510b9a16",
+    "src/lib/lazyPage.ts": "6196f9b7bcee3ad0e1c77efc65d04e2d1fdd0d99d3c3c4af5ab16785d81b6d42",
+    "src/lib/liveInvites.ts": "2577c453d07bf1cbda6ba7c487c47c73c8b6a759764ef37f4c436e07f0a7bf58",
+    "src/lib/motion.ts": "7c2cb2d008ccb1af8b00f46376835120365f2fe4d163c59e91cc6f6f859f1050",
+    "src/lib/motionPref.ts": "1c109c8ae8a0518391cb0753e4fc1f31808ac0a50ee7ac69631e4f8200eca26c",
+    "src/lib/music.ts": "cf41ebe4e193a16b302f98987570887a0401f8eab0680db581cbca5913211dda",
+    "src/lib/peerReview.ts": "8f012f63d0da36dbccec14ec3d60505dc24ffd2eb33574334883969e1ba56cd9",
+    "src/lib/player.ts": "7408ade27b909382a81b04f0d7b9e7b2806443f3f653cb13b70f7a361672b4ae",
+    "src/lib/playlist.ts": "597a3a627c543efb5e3a1517522d8cc9f0298988d0764a0915f06e5f3ba5454c",
+    "src/lib/pptx.ts": "b67b97cd5b701138110c2551ada882de17755d4e65aa3a969b5053532d61f82f",
+    "src/lib/progress.ts": "bf1703f2b2fc44acf75de337a36c3c5750978200b500b06c3851efd87246d5fe",
+    "src/lib/readPictures.ts": "8ee1028e94f7fc87776ef90464422774dc03650c5ffae4d8496b8b6b1877f890",
+    "src/lib/relevance.ts": "071dc70f499449ca5f662724eb1be0b69e4dce4e22086426d49429a8913a1c82",
+    "src/lib/repo/localRepo.ts": "6e27b5bdba0eb54cf83d0f2e0323eecc6913be5983496d865ac3d01b7cc2ab23",
+    "src/lib/repo/supabaseRepo.ts": "a071a44d904a9cb617938e2e1871ae981dfdca5ec3e2abb2e21e97ff4806cbcd",
+    "src/lib/repo/types.ts": "ef593608b3021578503fa135645b5ba3ae388246edc59c40682473960c60bc56",
+    "src/lib/reviewHistory.ts": "8751d15df09c69c395c8bcad628ab95669bd19884a19d096a01f69c04443f460",
+    "src/lib/rooms.ts": "e5d11db1decb236d90293ee6da5e073106c3df5b16384f6d052e0d900e6adcc4",
+    "src/lib/rtf.ts": "8d109bac572d168acc0fd8fc2c216b0e6a8d5b959030b30471fbe8d32dd5f8a1",
+    "src/lib/sample.ts": "0a625a24acd852ab035ea832af63ef42852e6ea4aa106b76c1aa83b478a3b68f",
+    "src/lib/shareBowl.ts": "634347360b2c1cc5a82f67d92f3ef04f5650c1b3a95be39b4f9447997f84e8c0",
+    "src/lib/showdown.ts": "7f1893d5dec5f28d316c3e75e113bb4575d2d4629e4037296e85bd4ec299c066",
+    "src/lib/slideRender.ts": "3d3d49df2916a1c38249b734ea17e293c5407ba6876d8b2a9263f41274fc4589",
+    "src/lib/sound.ts": "6ac4e9e19e8e864620e0ea71c03213c8576c3ae13700ae949fb6eb81a378e275",
+    "src/lib/soundPacks.ts": "818be1e06af110121d1beeba860bdb6d42471ff333264dcefd35c1038df4ed1a",
+    "src/lib/sources.ts": "b73530f65309cd25c94b2352dc930855eef9f841051c64666a5a1cd80083d86c",
+    "src/lib/spotify.ts": "3c590bcde6993fd5a13d2138ad3d5e29decc80702f96af8eb6270ef4157e5883",
+    "src/lib/spotifyApi.ts": "eb478ef92276848fa97078243b7fb58f0f702cb6b41ae649f582e0d71d247e09",
+    "src/lib/supabase.ts": "3e03e5e1947083dc635c5fdda4e525254daa26914740a62d9fceb708b522deb9",
+    "src/lib/synth.ts": "5333fdbf9b1a535dcf10bd658464a8175e5dc6f64801aa7a9b0963cee9899db1",
+    "src/lib/temporary.ts": "eab5c7e880414108a7bf0621703a09114801fa30306e582410ed2b7784ca1b05",
+    "src/lib/tts.worker.ts": "953a953ab744d52987cb8c7899cd29e8965ec50a6b367e939cbc778a13a3aad0",
+    "src/lib/tutorBoards.ts": "29221a4777b2f14815e354d152ee29f409af87077bba38df56664a7e4a601fef",
+    "src/lib/tutorBoardSync.ts": "b59432f2dad8d84381b2bf7bd4f0ddc38d58afbbd7ca17c431defb9177b774bb",
+    "src/lib/tutorImage.ts": "ebc6f6f4ee27a3a23e2b91f7f158ff8e7301599d349b9c3f2a602e768b1583f9",
+    "src/lib/tutorText.ts": "ba1abc700b29bc29541940d8f0f26414d3f1dd71982606d2c98d5402504ec7c2",
+    "src/lib/tutorWork.ts": "d382636e7275b9d1073e5ec8a04f9787d8dbd390f4cab08b2a71bd82a0363475",
+    "src/lib/util.ts": "4d2868492ec6889eb2d374c18c7ef74f8fc8f7f79579c497e6043c547b277bf1",
+    "src/lib/voices.ts": "1f6c547ec7067f3014b998ede558484c70374d6a5ba482a50e23b142e56df4e9",
+    "src/main.tsx": "7f2f8c2017d3ef93370f14434e33605aeced379a15834d20c46cff99d2f1a71d",
+    "src/modes/Aim.tsx": "809c5e1b127ac4f41565cee1a07c1028e24102371d7cd71a663cab7208dbe519",
+    "src/modes/ErrorCheck.tsx": "609d9c3dca1ac033a0e9d4efbd19d626eca69a2cf1f191b4b3557a6b9589b692",
+    "src/modes/FillBlanks.tsx": "8d0a381489621b4058363122e5479cdafb9bc66d68d257007f83071af42b9c27",
+    "src/modes/Flashcards.tsx": "59e73af97d15cf6f6834f5fd478ceab3984914bf42b83786854194e52a471180",
+    "src/modes/Fusion.tsx": "0a0183810d62309f717faa9a3ea50170fe94a01f208f65768bdfbe61628f0d19",
+    "src/modes/Jeopardy.tsx": "3b79afc92c8e74cf8a910e5ac0bc16b04b1b809459d256ff25bb3effe0ab08d6",
+    "src/modes/Layered.tsx": "57666abcca03f1035fd8e5cd9c0164795ba8e0f2a652579bb72ea4333daec1d8",
+    "src/modes/Match.tsx": "ddae632f0db700185ebd3d80d88f34e010c986287c9987d1e8835f8cd6b20b51",
+    "src/modes/Podcast.tsx": "c0b32ae8147d901d71a3d9fc5c15a398d1a42563d77e784c15440ea8883faae7",
+    "src/modes/Quiz.tsx": "b7bde216bd24ef98fc7fc365ef72d3bb5cf7650218db2df02c01b3716f642387",
+    "src/modes/Rapid.tsx": "18df5606c28d1bce00bd8a44e699b0fe19e86d2df8e8128aa7a0c32f69787718",
+    "src/modes/registry.ts": "6b688d5aa077c7f5099f05663c2500a0709b9360de52aff4d5910813d922cbb4",
+    "src/modes/Summary.tsx": "b6a2110e2f39990acdb483d31881df02a1359d296bc8648d9dc833071f8e147e",
+    "src/modes/types.ts": "bde7df515ee5ac7b78ede2d285ed91f8e79bcfbf729c7632e0881e412e344234",
+    "src/modes/Untangle.tsx": "90c1a225d886a5fc6aa1820a3c341605681a3d1a3322b2a8082cd8696c11cd29",
+    "src/pages/Admin.tsx": "115f09502fd876d6ca14c96e1f31ac2d53d9cfa600c29ea11ebfe44eaf4301fc",
+    "src/pages/BowlPage.tsx": "11bad22ce16238e751cc42b91a2397162d070885b1d426d2a68e1bd4ebcd34fa",
+    "src/pages/Cheatsheet.tsx": "cf232216776d884e27e385793056a170169d5b2d791637e6cae8f441f03263de",
+    "src/pages/CustomisePage.tsx": "b56d51faa07e0e35cf1b80fa13e2f474cd88a68209016ead37f26a59fcd29936",
+    "src/pages/ExamPaper.tsx": "bd82fde45ec5a936018d1abf36ed3a7300eab4de80264260ec0dd6eb2bc393fa",
+    "src/pages/FusePage.tsx": "5439501b0d1679917a3ad85213c399ef92307e268638aaa1a0fda3583d430834",
+    "src/pages/Home.tsx": "f3e2dbb7e6d15ae7c7488c9105be2018e7294cb3a4b904543a7f1e59e7ecdc10",
+    "src/pages/JoinRoom.tsx": "7d54c59849a181c06c2f20dd9fe8d010a2404d592eceed7e32a1612b589d4caa",
+    "src/pages/Landing.tsx": "7a3dabf8fde384170960cd877286b604a80a15afc34e55fa767d1f07306b08fb",
+    "src/pages/NewSet.tsx": "1ed50ba1f8aa500bfeebfcfedcb6c2449d3ffe15f01a3a4e420bf6b38d173a79",
+    "src/pages/NotFound.tsx": "206276719498527ee386ea5d3d845b191cd5d347341e594839ab598fa308f4a3",
+    "src/pages/Play.tsx": "ee11a71ab03be73afbf84f0918574aa8400e92317f8939a3e69e2ee029a99268",
+    "src/pages/Room.tsx": "4070bf73ff3be2820989e573e4e61f65c4ea54c0a6f9a433bfec228caccb3b54",
+    "src/pages/SavedRoom.tsx": "9d8c3e4e4402a36e74241c897a47811e9f5811068b4887fcc5864ee21ff0bfe3",
+    "src/pages/SetPage.tsx": "cdc2feb53bbfca3b265dbce9b4cb3968e0233ab696d9029f2197034e21a4e6c5",
+    "src/pages/SettingsPage.tsx": "251ba4fac9375445f5dca5115cf8063cc670002c4707e71a01676638df9a43ac",
+    "src/pages/Showdown.tsx": "907933eadaa006728719467db065fda954f719e7f70af3a15c2e767b63059cbf",
+    "src/pages/Slides.tsx": "ceffdd0eed044c65cc29c3ee9b389cec86117e89f408b58508ab7823aa732123",
+    "src/pages/SocialPage.tsx": "35e6ffa238245d41dda239061b6322edcd3e651df9b4a2b3b48960745452875a",
+    "src/pages/Sounds.tsx": "65bd6009587b5a7299caf7fac40e88167286c16a344bc31a1338ca18f6830d58",
+    "src/pages/Teach.tsx": "cd03046563d9ab10ccb28c6875e8a5972ac5fc7d528423708448d7585961d57c",
+    "src/pages/Themes.tsx": "a3f7bc60c20891b20adc9aed80d9c5baa893caa192dca0cbd0f95da178d1b67f",
+    "src/pages/Tutor.tsx": "5ad32791d955540521a13f3944770a63006e592ecebe20274dab683761572ca5",
+    "src/pages/TutorStart.tsx": "91348a328ea67d399085b2a0e62f0d8e9822d54ed028edd06d85ec5178088e75",
+    "src/pages/Wallpapers.tsx": "86b00488412883c4abaf1684fc39939268ed1e14c9c74e692864eef5b6a275a1",
+    "src/pages/Wardrobe.tsx": "47526ebe18f23cb5d880bdeb4cdb6d145e57149848a3a0663305fd03060130a0",
+    "src/store/app.ts": "4848553f9f7d131ab67e2af11e36a3025db34f8b0d9a314edecefe09ccd08163",
+    "src/store/settings.ts": "c4b57b4349a8f9d0ad6a8e3cf5b894600179ddbe8cd1361ee50b891264f737a0",
+    "src/store/tutor.ts": "03050670fdf8ba84494b1b691164499f9adca9a1a585c412eed9af96e819e890",
+    "shared/adminTypes.ts": "f815536a82e85e6f7ea33c910fc0a35af53531f71536774c476cc4bf341766c0",
+    "shared/allowance.ts": "673a921b578b6ea3058f2ad02ab9bb23ef36a70148cf6309190b405d3da24e3c",
+    "shared/exam.ts": "ab92f720486dfec62135d94554627e7741303a8f8b504e807376ec434e0d43df",
+    "shared/examSubjects.ts": "03a8e1fec305398ef9bb46531efebde0fc2371a8d0955d1b862a02312198e57e",
+    "shared/markup.ts": "340964b4da0f6af941bf78c5f1ca6723e0a15ea823c69be71212e56a5ef3a12a",
+    "shared/pictures.ts": "1ed0e0c5f913e5de667147f003824a739a13ce0d9d6a882bf038669c809b6ac1",
+    "shared/sanitize.ts": "6cd434a876fdc57eb93dfe92a58deffedeae6b6d1023a55bec62115b45035350",
+    "shared/tutor.ts": "9bb176ddc71c3e68db693f148453fbd938d1b6396286d59ca71f12d9c371ec13",
+    "shared/types.ts": "baf0e6c0267a52ef6d11c39fb32ecb636b08071cab8bece0d9f954c0f07d5410",
+    "server/admin.ts": "6a2bbe7f9ca27989383e680d60dec2e2d76e8c0e8516a634a9f9587bf2dcb00c",
+    "server/allowance.ts": "b6aa04a559b8cbc5bbf253ca498accd86a42ef7baa3daa6f4164481a91a49d06",
+    "server/guard.ts": "602c81839bb76764003e3501350688946fb93e17bc3626a5dbe850a484ff0500",
+    "server/handler.ts": "ed3bb713b32cd37b8f7036718bad2e7f4b1a138ffb918ac3b60f90fd518b464a",
+    "server/normalize.ts": "c381dde3f3f7b13d72581a6e40019496e9f99e9e0f905b65e6ed18d78e05d51b",
+    "server/polish.ts": "0d1091f0990b5a6b247d8e8cdb5536da53cec95deb774e5c925e7883af9de28b",
+    "server/pricing.ts": "764fef4e08f815ecdb322d91b6548f5df306b244181ee6c6e00d66995e3b54f4",
+    "server/prompts.ts": "35518ba64467a4702ff412083ca641fd88b344b8d484aaf85b8c5ba7db439c0c",
+    "server/provider.ts": "e5e62affd7c99743d5d323df84ba2521247ec3216274e7d3832651358965f456",
+    "server/tutorWatch.ts": "ea01af269ad41f2c4e7cb1bbd019ccb74dc1e992c05e7e3111399d4e09fd1c81",
+    "server/usage.ts": "0faa17ed1431155ddf3873a1c0351f17af5bec206c66e1bad1e17d39c9d74996",
+    "api/admin-usage.ts": "71748015da4ff5b43d5be501a9793e0a800b3e1da4e62f81b0f186d00f6cd39c",
+    "api/generate.ts": "5ac0ff1668c4151d28f762d1e91a1c2512c855019d3c2e9c733eddafa5d9e7ac",
+    "api/my-allowance.ts": "584dac73ce0c39a63a09e20a69a8be902b4666239260bfc985c9518a16790b88",
+    "submission-support/tests/coverage-selected.mjs": "1de58f488458e407dbd992e25d4371f3be9a8d9d0ed07885f0744581f32ed012",
+    "submission-support/tests/final-run-results.cjs": "058b65cae06cbe1b9666af679a525bfddcb7d6bcaaa4024fdec157efc8ab92c3",
+    "submission-support/tests/final-run-source.cjs": "416a936b6bffdffc6e7c297e03562c6eb35e59ae85986bad2b9e272c91c1f8c3",
+    "submission-support/tests/mutate.mjs": "47f4eba5b651ad463ec108ba850635c29e265b9145ed86b914f5b96959d1820c",
+    "submission-support/tests/performance.test.ts": "f554cbb3b4fd156b43aa67adb809f9f43a8ee2f2a35ce112ff8883c1574fcd9b",
+    "submission-support/tests/privacy.test.ts": "63b8ddca6c906d65c881ba51c05a20b5f16d6d434c76ae57745e9227081f41cf",
+    "submission-support/tests/purchases.test.ts": "02e49d7c66044de1d71a9967c4323ab540eb304aa1b576065f808be9dc7bd7a8",
+    "submission-support/tests/record-final-run.cjs": "7645bd4d6106f83e17e752430f4bd960c1f22970f1c7512c1b71cdaf685b7d5c",
+    "submission-support/tests/saving.test.ts": "5c212a06fb0322d2698b4b28735132547a5638ff8312a4a8d3f78a6820fc306d",
+    "submission-support/tests/scaffold.ts": "260715c3e61c473d3f883ec0c71ae5a2b92c32e2bfaa3c25848883b18ac6081c",
+    "submission-support/tests/validation/browser-data.cjs": "138fcb736a5a6bc4ed02d6d678b74f06c25b79981c5e6496d4736792dc7ff6e3",
+    "submission-support/tests/validation/browser-storage.cjs": "9edb86f6d5e521b9f39ffe3e73efcabbf75ac81cc66f04c10bba8740d4b66f16",
+    "submission-support/tests/validation/browser-support.cjs": "db6648cdef86c59016b4f28d28a123776be0b857468ed86b8673a6a9d0bbb2b9",
+    "submission-support/tests/validation/browser-timing.cjs": "c9fa0f5f39c4e9ecf2a34a88f0c03e1d9c33c389436ad6dca410d50f3c6072e0",
+    "submission-support/tests/validation/persistence-follow-up.test.ts": "11926f7672c47aeb58225cf6937dda3eb8f0a6746f9d4853ca9f2d0e4a1919dd",
+    "submission-support/tests/validation/run-checks.cjs": "0194dd73ebbbea760229f0d9703378454abfbd806588b13469ce0ad6c0db87cb",
+    "submission-support/tests/validation/stub-controls.test.ts": "1a24e3f6e85199af689de4763adf79758b16517e5e5aec30d715c3c6ea1a8d91",
+    "submission-support/tests/validation/vitest.config.ts": "1c9351e36db58934cf8c7c28d10d83df7d91b4656bba9848e1bbcb569b8ffa68",
+    "submission-support/tests/xp-levels.test.ts": "31bf6985a21c174ae0c4d07c18c53d7a392cba14ff8acaad085a96e3d746123a"
+  },
+  "checkRecords": {
+    "saving": {
+      "recordedAt": "2026-11-24T13:11:11.034Z",
+      "entries": [
+        {
+          "requirement": 1,
+          "test": "T1 notes",
+          "input": "T1 notes",
+          "actual": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "expected": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "pass": true
+        },
+        {
+          "requirement": 1,
+          "test": "60,000 ASCII characters (upper boundary)",
+          "input": "60,000 ASCII characters (upper boundary)",
+          "actual": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx… (60000 characters)",
+          "expected": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx… (60000 characters)",
+          "pass": true
+        },
+        {
+          "requirement": 1,
+          "test": "non-English text",
+          "input": "non-English text",
+          "actual": "Photosynthèse: la lumière → énergie. 光合作用は葉緑体で起こる。Фотосинтез.",
+          "expected": "Photosynthèse: la lumière → énergie. 光合作用は葉緑体で起こる。Фотосинтез.",
+          "pass": true
+        },
+        {
+          "requirement": 1,
+          "test": "emoji",
+          "input": "emoji",
+          "actual": "Cells 🧫 divide 🔬 by mitosis ➗ and meiosis 🧬.",
+          "expected": "Cells 🧫 divide 🔬 by mitosis ➗ and meiosis 🧬.",
+          "pass": true
+        },
+        {
+          "requirement": 1,
+          "test": "T3 stored data",
+          "input": "60,000 + 1 characters",
+          "actual": "{\"profile\":{\"id\":\"287c08d0-0f9f-4217-beb7-b9483d1b… (61422 characters)",
+          "expected": "{\"profile\":{\"id\":\"287c08d0-0f9f-4217-beb7-b9483d1b… (61422 characters)",
+          "pass": true
+        },
+        {
+          "test": "T7a time",
+          "requirement": 4,
+          "input": "full storage",
+          "expected": "under 10,000 ms",
+          "actual": 0.03460000000001173,
+          "pass": true
+        },
+        {
+          "requirement": 4,
+          "test": "T7a earlier set",
+          "input": "T7a earlier set",
+          "actual": [
+            "Kept"
+          ],
+          "expected": [
+            "Kept"
+          ],
+          "pass": true
+        },
+        {
+          "requirement": 4,
+          "test": "T7b reported as saved",
+          "input": "T7b reported as saved",
+          "actual": true,
+          "expected": false,
+          "pass": false,
+          "note": "known error E1"
+        },
+        {
+          "requirement": 9,
+          "test": "damaged JSON",
+          "input": "damaged JSON",
+          "actual": "opened",
+          "expected": "opened",
+          "pass": true
+        },
+        {
+          "requirement": 9,
+          "test": "blocked storage",
+          "input": "blocked storage",
+          "actual": "opened",
+          "expected": "opened",
+          "pass": true
+        },
+        {
+          "requirement": 9,
+          "test": "wrong-shaped saved data",
+          "input": "wrong-shaped saved data",
+          "actual": "this.store.sets is not iterable",
+          "expected": "opened",
+          "pass": false,
+          "note": "known error E3"
+        },
+        {
+          "requirement": 9,
+          "test": "start-up warning shown",
+          "input": "start-up warning shown",
+          "actual": false,
+          "expected": true,
+          "pass": false,
+          "note": "known error E4"
+        }
+      ]
+    },
+    "purchases": {
+      "recordedAt": "2026-11-24T13:11:10.827Z",
+      "entries": [
+        {
+          "requirement": 3,
+          "test": "T6 XP spent",
+          "input": "T6 XP spent",
+          "actual": 60,
+          "expected": 60,
+          "pass": true
+        },
+        {
+          "requirement": 3,
+          "test": "not owned / below",
+          "input": "not owned / below",
+          "actual": 59,
+          "expected": 59,
+          "pass": true
+        },
+        {
+          "requirement": 3,
+          "test": "not owned / equal",
+          "input": "not owned / equal",
+          "actual": 0,
+          "expected": 0,
+          "pass": true
+        },
+        {
+          "requirement": 3,
+          "test": "not owned / above",
+          "input": "not owned / above",
+          "actual": 1,
+          "expected": 1,
+          "pass": true
+        },
+        {
+          "requirement": 3,
+          "test": "bought / below",
+          "input": "bought / below",
+          "actual": 59,
+          "expected": 59,
+          "pass": true
+        },
+        {
+          "requirement": 3,
+          "test": "earned free / below",
+          "input": "earned free / below",
+          "actual": 59,
+          "expected": 59,
+          "pass": true
+        },
+        {
+          "requirement": 3,
+          "test": "bought / equal",
+          "input": "bought / equal",
+          "actual": 60,
+          "expected": 60,
+          "pass": true
+        },
+        {
+          "requirement": 3,
+          "test": "earned free / equal",
+          "input": "earned free / equal",
+          "actual": 60,
+          "expected": 60,
+          "pass": true
+        },
+        {
+          "requirement": 3,
+          "test": "bought / above",
+          "input": "bought / above",
+          "actual": 61,
+          "expected": 61,
+          "pass": true
+        },
+        {
+          "requirement": 3,
+          "test": "earned free / above",
+          "input": "earned free / above",
+          "actual": 61,
+          "expected": 61,
+          "pass": true
+        }
+      ]
+    },
+    "xp-levels": {
+      "recordedAt": "2026-11-24T13:11:11.007Z",
+      "entries": [
+        {
+          "requirement": 2,
+          "test": "level at 0 XP",
+          "input": 0,
+          "actual": 1,
+          "expected": 1,
+          "pass": true
+        },
+        {
+          "requirement": 2,
+          "test": "level at 99 XP",
+          "input": 99,
+          "actual": 1,
+          "expected": 1,
+          "pass": true
+        },
+        {
+          "requirement": 2,
+          "test": "level at 100 XP",
+          "input": 100,
+          "actual": 2,
+          "expected": 2,
+          "pass": true
+        },
+        {
+          "requirement": 2,
+          "test": "level at 101 XP",
+          "input": 101,
+          "actual": 2,
+          "expected": 2,
+          "pass": true
+        },
+        {
+          "requirement": 2,
+          "test": "level at 299 XP",
+          "input": 299,
+          "actual": 2,
+          "expected": 2,
+          "pass": true
+        },
+        {
+          "requirement": 2,
+          "test": "level at 300 XP",
+          "input": 300,
+          "actual": 3,
+          "expected": 3,
+          "pass": true
+        },
+        {
+          "requirement": 2,
+          "test": "level at 301 XP",
+          "input": 301,
+          "actual": 3,
+          "expected": 3,
+          "pass": true
+        },
+        {
+          "requirement": 2,
+          "test": "level at 1499 XP",
+          "input": 1499,
+          "actual": 5,
+          "expected": 5,
+          "pass": true
+        },
+        {
+          "requirement": 2,
+          "test": "level at 1500 XP",
+          "input": 1500,
+          "actual": 6,
+          "expected": 6,
+          "pass": true
+        },
+        {
+          "requirement": 2,
+          "test": "level at 1501 XP",
+          "input": 1501,
+          "actual": 6,
+          "expected": 6,
+          "pass": true
+        },
+        {
+          "requirement": 2,
+          "test": "award 399",
+          "input": 399,
+          "actual": 399,
+          "expected": 399,
+          "pass": true
+        },
+        {
+          "requirement": 2,
+          "test": "award 400",
+          "input": 400,
+          "actual": 400,
+          "expected": 400,
+          "pass": true
+        },
+        {
+          "requirement": 2,
+          "test": "award 401",
+          "input": 401,
+          "actual": 400,
+          "expected": 400,
+          "pass": true
+        },
+        {
+          "requirement": 2,
+          "test": "T5 saved XP",
+          "input": "T5 saved XP",
+          "actual": 400,
+          "expected": 400,
+          "pass": true
+        }
+      ]
+    }
+  }
+}

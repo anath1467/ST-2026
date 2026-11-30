@@ -1,0 +1,122 @@
+LO5 XP level boundaries
+24 November 2026
+Filter: T4/boundary
+
+Original comparison (<=)
+
+ RUN  v5.0.2 C:/Ashish Work/noodle-software-testing/.tmp/mutation-current-fd70b861a3a341ffb8d473f442ba7f3a
+
+ ✓ submission-support/tests/xp-levels.test.ts (15 tests | 5 skipped) 7ms
+   ✓ Req 2 unit: level from lifetime XP (boundary values) (10)
+     ✓ T4/boundary: 0 XP is level 1 2ms
+     ✓ T4/boundary: 99 XP is level 1 0ms
+     ✓ T4/boundary: 100 XP is level 2 0ms
+     ✓ T4/boundary: 101 XP is level 2 0ms
+     ✓ T4/boundary: 299 XP is level 2 0ms
+     ✓ T4/boundary: 300 XP is level 3 0ms
+     ✓ T4/boundary: 301 XP is level 3 0ms
+     ✓ T4/boundary: 1499 XP is level 5 0ms
+     ✓ T4/boundary: 1500 XP is level 6 0ms
+     ✓ T4/boundary: 1501 XP is level 6 0ms
+   ↓ Req 2 integration: awards through the app store apply the 400 XP cap (5)
+     ↓ an award of 399 XP adds 399 to lifetime XP
+     ↓ an award of 400 XP adds 400 to lifetime XP
+     ↓ an award of 401 XP adds 400 to lifetime XP
+     ↓ user-guide example: 150 XP earned in a game is doubled to 300 and saved in full
+     ↓ T5: 250 XP earned in a session is doubled to 500, then capped so lifetime XP rises by 400
+
+ Test Files  1 passed (1)
+      Tests  10 passed | 5 skipped (15)
+   Start at  13:12:37
+   Duration  411ms (transform 49%, import 46%, tests 3%, worker 2%)
+
+Changed comparison (<)
+
+ RUN  v5.0.2 C:/Ashish Work/noodle-software-testing/.tmp/mutation-current-fd70b861a3a341ffb8d473f442ba7f3a
+
+ ❯ submission-support/tests/xp-levels.test.ts (15 tests | 3 failed | 5 skipped) 13ms
+   ❯ Req 2 unit: level from lifetime XP (boundary values) (10)
+     ✓ T4/boundary: 0 XP is level 1 1ms
+     ✓ T4/boundary: 99 XP is level 1 0ms
+     × T4/boundary: 100 XP is level 2 6ms
+     ✓ T4/boundary: 101 XP is level 2 0ms
+     ✓ T4/boundary: 299 XP is level 2 0ms
+     × T4/boundary: 300 XP is level 3 1ms
+     ✓ T4/boundary: 301 XP is level 3 0ms
+     ✓ T4/boundary: 1499 XP is level 5 0ms
+     × T4/boundary: 1500 XP is level 6 0ms
+     ✓ T4/boundary: 1501 XP is level 6 0ms
+   ↓ Req 2 integration: awards through the app store apply the 400 XP cap (5)
+     ↓ an award of 399 XP adds 399 to lifetime XP
+     ↓ an award of 400 XP adds 400 to lifetime XP
+     ↓ an award of 401 XP adds 400 to lifetime XP
+     ↓ user-guide example: 150 XP earned in a game is doubled to 300 and saved in full
+     ↓ T5: 250 XP earned in a session is doubled to 500, then capped so lifetime XP rises by 400
+
+ Test Files  1 failed (1)
+      Tests  3 failed | 7 passed | 5 skipped (15)
+   Start at  13:12:38
+   Duration  419ms (transform 46%, import 46%, tests 5%, worker 2%)
+
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  submission-support/tests/xp-levels.test.ts > Req 2 unit: level from lifetime XP (boundary values) > T4/boundary: 100 XP is level 2
+AssertionError: expected 1 to deeply equal 2
+
+- Expected
++ Received
+
+- 2
++ 1
+
+ ❯ checkValue submission-support/tests/scaffold.ts:94:18
+     92|   recordCheck(checkResult)
+     93|
+     94|   expect(actual).toEqual(expected)
+       |                  ^
+     95|   checkResult.pass = true
+     96| }
+ ❯ submission-support/tests/xp-levels.test.ts:24:7
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯
+
+ FAIL  submission-support/tests/xp-levels.test.ts > Req 2 unit: level from lifetime XP (boundary values) > T4/boundary: 300 XP is level 3
+AssertionError: expected 2 to deeply equal 3
+
+- Expected
++ Received
+
+- 3
++ 2
+
+ ❯ checkValue submission-support/tests/scaffold.ts:94:18
+     92|   recordCheck(checkResult)
+     93|
+     94|   expect(actual).toEqual(expected)
+       |                  ^
+     95|   checkResult.pass = true
+     96| }
+ ❯ submission-support/tests/xp-levels.test.ts:24:7
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯
+
+ FAIL  submission-support/tests/xp-levels.test.ts > Req 2 unit: level from lifetime XP (boundary values) > T4/boundary: 1500 XP is level 6
+AssertionError: expected 5 to deeply equal 6
+
+- Expected
++ Received
+
+- 6
++ 5
+
+ ❯ checkValue submission-support/tests/scaffold.ts:94:18
+     92|   recordCheck(checkResult)
+     93|
+     94|   expect(actual).toEqual(expected)
+       |                  ^
+     95|   checkResult.pass = true
+     96| }
+ ❯ submission-support/tests/xp-levels.test.ts:24:7
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/3]⎯

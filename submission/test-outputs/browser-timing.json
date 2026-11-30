@@ -1,0 +1,540 @@
+{
+  "mode": "local browser storage",
+  "conditions": "Headless Chrome with reduced motion, a fresh profile and a local test server.",
+  "workload": {
+    "sets": 20,
+    "charactersPerSet": 10000,
+    "warmUps": 5,
+    "opens": 100
+  },
+  "target": {
+    "withinMs": 1000,
+    "minimumOpens": 95
+  },
+  "measurements": [
+    {
+      "open": 1,
+      "set": "Timing set 1",
+      "durationMs": 45.100000001490116
+    },
+    {
+      "open": 2,
+      "set": "Timing set 2",
+      "durationMs": 48.5
+    },
+    {
+      "open": 3,
+      "set": "Timing set 3",
+      "durationMs": 52.69999999925494
+    },
+    {
+      "open": 4,
+      "set": "Timing set 4",
+      "durationMs": 49.79999999701977
+    },
+    {
+      "open": 5,
+      "set": "Timing set 5",
+      "durationMs": 51.900000002235174
+    },
+    {
+      "open": 6,
+      "set": "Timing set 6",
+      "durationMs": 50.099999997764826
+    },
+    {
+      "open": 7,
+      "set": "Timing set 7",
+      "durationMs": 50.100000001490116
+    },
+    {
+      "open": 8,
+      "set": "Timing set 8",
+      "durationMs": 49.29999999701977
+    },
+    {
+      "open": 9,
+      "set": "Timing set 9",
+      "durationMs": 44.5
+    },
+    {
+      "open": 10,
+      "set": "Timing set 10",
+      "durationMs": 51.30000000074506
+    },
+    {
+      "open": 11,
+      "set": "Timing set 11",
+      "durationMs": 52.19999999925494
+    },
+    {
+      "open": 12,
+      "set": "Timing set 12",
+      "durationMs": 51.79999999701977
+    },
+    {
+      "open": 13,
+      "set": "Timing set 13",
+      "durationMs": 53.30000000074506
+    },
+    {
+      "open": 14,
+      "set": "Timing set 14",
+      "durationMs": 58.19999999925494
+    },
+    {
+      "open": 15,
+      "set": "Timing set 15",
+      "durationMs": 51.20000000298023
+    },
+    {
+      "open": 16,
+      "set": "Timing set 16",
+      "durationMs": 67.09999999776483
+    },
+    {
+      "open": 17,
+      "set": "Timing set 17",
+      "durationMs": 85.29999999701977
+    },
+    {
+      "open": 18,
+      "set": "Timing set 18",
+      "durationMs": 54.099999997764826
+    },
+    {
+      "open": 19,
+      "set": "Timing set 19",
+      "durationMs": 52.30000000074506
+    },
+    {
+      "open": 20,
+      "set": "Timing set 20",
+      "durationMs": 57.599999997764826
+    },
+    {
+      "open": 21,
+      "set": "Timing set 1",
+      "durationMs": 82.30000000074506
+    },
+    {
+      "open": 22,
+      "set": "Timing set 2",
+      "durationMs": 64.19999999925494
+    },
+    {
+      "open": 23,
+      "set": "Timing set 3",
+      "durationMs": 74.89999999850988
+    },
+    {
+      "open": 24,
+      "set": "Timing set 4",
+      "durationMs": 61.30000000074506
+    },
+    {
+      "open": 25,
+      "set": "Timing set 5",
+      "durationMs": 60.399999998509884
+    },
+    {
+      "open": 26,
+      "set": "Timing set 6",
+      "durationMs": 45
+    },
+    {
+      "open": 27,
+      "set": "Timing set 7",
+      "durationMs": 60.80000000074506
+    },
+    {
+      "open": 28,
+      "set": "Timing set 8",
+      "durationMs": 48.70000000298023
+    },
+    {
+      "open": 29,
+      "set": "Timing set 9",
+      "durationMs": 53.69999999925494
+    },
+    {
+      "open": 30,
+      "set": "Timing set 10",
+      "durationMs": 46.599999997764826
+    },
+    {
+      "open": 31,
+      "set": "Timing set 11",
+      "durationMs": 45.5
+    },
+    {
+      "open": 32,
+      "set": "Timing set 12",
+      "durationMs": 45.5
+    },
+    {
+      "open": 33,
+      "set": "Timing set 13",
+      "durationMs": 52.600000001490116
+    },
+    {
+      "open": 34,
+      "set": "Timing set 14",
+      "durationMs": 53.099999997764826
+    },
+    {
+      "open": 35,
+      "set": "Timing set 15",
+      "durationMs": 49.599999997764826
+    },
+    {
+      "open": 36,
+      "set": "Timing set 16",
+      "durationMs": 52.69999999925494
+    },
+    {
+      "open": 37,
+      "set": "Timing set 17",
+      "durationMs": 48.80000000074506
+    },
+    {
+      "open": 38,
+      "set": "Timing set 18",
+      "durationMs": 49
+    },
+    {
+      "open": 39,
+      "set": "Timing set 19",
+      "durationMs": 50.5
+    },
+    {
+      "open": 40,
+      "set": "Timing set 20",
+      "durationMs": 50.099999997764826
+    },
+    {
+      "open": 41,
+      "set": "Timing set 1",
+      "durationMs": 49.29999999701977
+    },
+    {
+      "open": 42,
+      "set": "Timing set 2",
+      "durationMs": 52.100000001490116
+    },
+    {
+      "open": 43,
+      "set": "Timing set 3",
+      "durationMs": 48.5
+    },
+    {
+      "open": 44,
+      "set": "Timing set 4",
+      "durationMs": 43.599999997764826
+    },
+    {
+      "open": 45,
+      "set": "Timing set 5",
+      "durationMs": 50.30000000074506
+    },
+    {
+      "open": 46,
+      "set": "Timing set 6",
+      "durationMs": 51.80000000074506
+    },
+    {
+      "open": 47,
+      "set": "Timing set 7",
+      "durationMs": 52.69999999925494
+    },
+    {
+      "open": 48,
+      "set": "Timing set 8",
+      "durationMs": 48.5
+    },
+    {
+      "open": 49,
+      "set": "Timing set 9",
+      "durationMs": 48
+    },
+    {
+      "open": 50,
+      "set": "Timing set 10",
+      "durationMs": 47.80000000074506
+    },
+    {
+      "open": 51,
+      "set": "Timing set 11",
+      "durationMs": 51.899999998509884
+    },
+    {
+      "open": 52,
+      "set": "Timing set 12",
+      "durationMs": 49.5
+    },
+    {
+      "open": 53,
+      "set": "Timing set 13",
+      "durationMs": 47.399999998509884
+    },
+    {
+      "open": 54,
+      "set": "Timing set 14",
+      "durationMs": 40.5
+    },
+    {
+      "open": 55,
+      "set": "Timing set 15",
+      "durationMs": 44
+    },
+    {
+      "open": 56,
+      "set": "Timing set 16",
+      "durationMs": 51.5
+    },
+    {
+      "open": 57,
+      "set": "Timing set 17",
+      "durationMs": 51.79999999701977
+    },
+    {
+      "open": 58,
+      "set": "Timing set 18",
+      "durationMs": 57.399999998509884
+    },
+    {
+      "open": 59,
+      "set": "Timing set 19",
+      "durationMs": 57.29999999701977
+    },
+    {
+      "open": 60,
+      "set": "Timing set 20",
+      "durationMs": 61.19999999925494
+    },
+    {
+      "open": 61,
+      "set": "Timing set 1",
+      "durationMs": 58.20000000298023
+    },
+    {
+      "open": 62,
+      "set": "Timing set 2",
+      "durationMs": 64.80000000074506
+    },
+    {
+      "open": 63,
+      "set": "Timing set 3",
+      "durationMs": 57.69999999925494
+    },
+    {
+      "open": 64,
+      "set": "Timing set 4",
+      "durationMs": 58.399999998509884
+    },
+    {
+      "open": 65,
+      "set": "Timing set 5",
+      "durationMs": 53.400000002235174
+    },
+    {
+      "open": 66,
+      "set": "Timing set 6",
+      "durationMs": 61
+    },
+    {
+      "open": 67,
+      "set": "Timing set 7",
+      "durationMs": 51.19999999925494
+    },
+    {
+      "open": 68,
+      "set": "Timing set 8",
+      "durationMs": 49.30000000074506
+    },
+    {
+      "open": 69,
+      "set": "Timing set 9",
+      "durationMs": 65.19999999925494
+    },
+    {
+      "open": 70,
+      "set": "Timing set 10",
+      "durationMs": 50.79999999701977
+    },
+    {
+      "open": 71,
+      "set": "Timing set 11",
+      "durationMs": 49.600000001490116
+    },
+    {
+      "open": 72,
+      "set": "Timing set 12",
+      "durationMs": 41.899999998509884
+    },
+    {
+      "open": 73,
+      "set": "Timing set 13",
+      "durationMs": 48.30000000074506
+    },
+    {
+      "open": 74,
+      "set": "Timing set 14",
+      "durationMs": 45.30000000074506
+    },
+    {
+      "open": 75,
+      "set": "Timing set 15",
+      "durationMs": 50.20000000298023
+    },
+    {
+      "open": 76,
+      "set": "Timing set 16",
+      "durationMs": 49.899999998509884
+    },
+    {
+      "open": 77,
+      "set": "Timing set 17",
+      "durationMs": 48.29999999701977
+    },
+    {
+      "open": 78,
+      "set": "Timing set 18",
+      "durationMs": 52.80000000074506
+    },
+    {
+      "open": 79,
+      "set": "Timing set 19",
+      "durationMs": 48.900000002235174
+    },
+    {
+      "open": 80,
+      "set": "Timing set 20",
+      "durationMs": 49.400000002235174
+    },
+    {
+      "open": 81,
+      "set": "Timing set 1",
+      "durationMs": 42
+    },
+    {
+      "open": 82,
+      "set": "Timing set 2",
+      "durationMs": 48.599999997764826
+    },
+    {
+      "open": 83,
+      "set": "Timing set 3",
+      "durationMs": 46.399999998509884
+    },
+    {
+      "open": 84,
+      "set": "Timing set 4",
+      "durationMs": 50.600000001490116
+    },
+    {
+      "open": 85,
+      "set": "Timing set 5",
+      "durationMs": 48.399999998509884
+    },
+    {
+      "open": 86,
+      "set": "Timing set 6",
+      "durationMs": 41.79999999701977
+    },
+    {
+      "open": 87,
+      "set": "Timing set 7",
+      "durationMs": 47.899999998509884
+    },
+    {
+      "open": 88,
+      "set": "Timing set 8",
+      "durationMs": 44.899999998509884
+    },
+    {
+      "open": 89,
+      "set": "Timing set 9",
+      "durationMs": 48.899999998509884
+    },
+    {
+      "open": 90,
+      "set": "Timing set 10",
+      "durationMs": 49
+    },
+    {
+      "open": 91,
+      "set": "Timing set 11",
+      "durationMs": 60.399999998509884
+    },
+    {
+      "open": 92,
+      "set": "Timing set 12",
+      "durationMs": 51.30000000074506
+    },
+    {
+      "open": 93,
+      "set": "Timing set 13",
+      "durationMs": 48.19999999925494
+    },
+    {
+      "open": 94,
+      "set": "Timing set 14",
+      "durationMs": 48.80000000074506
+    },
+    {
+      "open": 95,
+      "set": "Timing set 15",
+      "durationMs": 51.70000000298023
+    },
+    {
+      "open": 96,
+      "set": "Timing set 16",
+      "durationMs": 52.80000000074506
+    },
+    {
+      "open": 97,
+      "set": "Timing set 17",
+      "durationMs": 59.19999999925494
+    },
+    {
+      "open": 98,
+      "set": "Timing set 18",
+      "durationMs": 57.80000000074506
+    },
+    {
+      "open": 99,
+      "set": "Timing set 19",
+      "durationMs": 63.69999999925494
+    },
+    {
+      "open": 100,
+      "set": "Timing set 20",
+      "durationMs": 59.20000000298023
+    }
+  ],
+  "recordedAt": "2026-11-24T13:10:54.791Z",
+  "node": "v24.15.0",
+  "platform": "win32 x64",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "revision": "73f9d4a9d13a585714388668d746dd5c579d6fdd",
+  "browser": "157.0.8103.79",
+  "base": "http://127.0.0.1:63388",
+  "control": {
+    "delayMs": 250,
+    "observedMs": 254.30000000074506,
+    "passed": true
+  },
+  "summary": {
+    "withinTarget": 100,
+    "overTarget": 0,
+    "medianMs": 50.69999999925494,
+    "p95Ms": 64.80000000074506,
+    "maxMs": 85.29999999701977,
+    "targetMet": true
+  },
+  "completedAt": "2026-11-24T13:11:42.133Z"
+}

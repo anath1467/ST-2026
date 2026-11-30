@@ -1,0 +1,192 @@
+{
+  "base": "http://127.0.0.1:63335",
+  "notes": "LO2 Biology control: cells contain DNA. Cell membranes control transport.",
+  "checks": [
+    {
+      "name": "Normal UI save survives browser reload",
+      "pass": true
+    },
+    {
+      "name": "Positive and negative note-comparison controls",
+      "pass": true
+    },
+    {
+      "name": "Real quota exception preserves previous stored record",
+      "pass": true
+    },
+    {
+      "name": "Full-storage UI save reports success but new data is not persisted (E1)",
+      "pass": true
+    },
+    {
+      "name": "Damaged real JSON opens an empty repository without warning (E4)",
+      "pass": true
+    },
+    {
+      "name": "Opaque-origin frame denies real storage access",
+      "pass": true
+    },
+    {
+      "name": "Wrong-shaped real JSON makes LocalRepo.listSets reject (E3)",
+      "pass": true
+    }
+  ],
+  "observations": {
+    "normal": {
+      "savedSet": {
+        "id": "5df26391-554f-47b4-83de-c423dc4385bb",
+        "title": "LO2 Biology control: cells contain DNA. Cell membranes co...",
+        "notes": "LO2 Biology control: cells contain DNA. Cell membranes control transport.",
+        "instructions": null,
+        "subject": null,
+        "createdAt": "2026-11-24T13:10:42.816Z",
+        "updatedAt": "2026-11-24T13:10:42.816Z"
+      },
+      "afterReload": {
+        "id": "5df26391-554f-47b4-83de-c423dc4385bb",
+        "title": "LO2 Biology control: cells contain DNA. Cell membranes co...",
+        "notes": "LO2 Biology control: cells contain DNA. Cell membranes control transport.",
+        "instructions": null,
+        "subject": null,
+        "createdAt": "2026-11-24T13:10:42.816Z",
+        "updatedAt": "2026-11-24T13:10:42.816Z"
+      }
+    },
+    "quota": {
+      "fillCodeUnits": 5242235,
+      "errors": [
+        "QuotaExceededError"
+      ],
+      "probeError": "QuotaExceededError",
+      "previous": {
+        "profile": {
+          "id": "01145abd-937a-45f7-8487-8064d5c825cc",
+          "displayName": "Noodler",
+          "xp": 0,
+          "dailyGoal": 50,
+          "currentStreak": 0,
+          "longestStreak": 0,
+          "lastStudyDate": null,
+          "goalDays": 0,
+          "cramsCompleted": 0,
+          "interests": [],
+          "spentXp": 0,
+          "ownedIngredients": [],
+          "ownedCosmetics": [],
+          "outfit": {}
+        },
+        "sets": [
+          {
+            "id": "6082bd61-4b91-4870-85c4-311658306606",
+            "title": "LO2 Biology control: cells contain DNA. Cell membranes co...",
+            "notes": "LO2 Biology control: cells contain DNA. Cell membranes control transport.",
+            "instructions": null,
+            "subject": null,
+            "createdAt": "2026-11-24T13:10:46.258Z",
+            "updatedAt": "2026-11-24T13:10:46.258Z"
+          }
+        ],
+        "generations": [],
+        "xpByDate": {}
+      },
+      "after": {
+        "profile": {
+          "id": "01145abd-937a-45f7-8487-8064d5c825cc",
+          "displayName": "Noodler",
+          "xp": 0,
+          "dailyGoal": 50,
+          "currentStreak": 0,
+          "longestStreak": 0,
+          "lastStudyDate": null,
+          "goalDays": 0,
+          "cramsCompleted": 0,
+          "interests": [],
+          "spentXp": 0,
+          "ownedIngredients": [],
+          "ownedCosmetics": [],
+          "outfit": {}
+        },
+        "sets": [
+          {
+            "id": "6082bd61-4b91-4870-85c4-311658306606",
+            "title": "LO2 Biology control: cells contain DNA. Cell membranes co...",
+            "notes": "LO2 Biology control: cells contain DNA. Cell membranes control transport.",
+            "instructions": null,
+            "subject": null,
+            "createdAt": "2026-11-24T13:10:46.258Z",
+            "updatedAt": "2026-11-24T13:10:46.258Z"
+          }
+        ],
+        "generations": [],
+        "xpByDate": {}
+      }
+    },
+    "falseSuccess": {
+      "memory": [
+        "LO2 Quota control: these new notes must not be reported as saved.",
+        "LO2 Biology control: cells contain DNA. Cell membranes control transport."
+      ],
+      "stored": [
+        "LO2 Biology control: cells contain DNA. Cell membranes control transport."
+      ],
+      "successToast": "Study set saved.",
+      "afterReloadMissing": true
+    },
+    "damaged": {
+      "status": "ready",
+      "notice": null,
+      "sets": [],
+      "raw": "not json at all"
+    },
+    "blocked": {
+      "error": "SecurityError"
+    },
+    "wrongShape": {
+      "error": "TypeError",
+      "message": "this.store.sets is not iterable"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "01-normal-save-reloaded.png",
+      "url": "http://127.0.0.1:63335/app/set/5df26391-554f-47b4-83de-c423dc4385bb",
+      "capturedAt": "2026-11-24T13:10:44.337Z"
+    },
+    {
+      "file": "02-quota-false-success.png",
+      "url": "http://127.0.0.1:63335/app/set/17feecf5-3c08-48c6-8ab8-c2c3e4e73d96",
+      "capturedAt": "2026-11-24T13:10:48.287Z"
+    },
+    {
+      "file": "03-quota-reload-previous-set-only.png",
+      "url": "http://127.0.0.1:63335/app",
+      "capturedAt": "2026-11-24T13:10:49.377Z"
+    },
+    {
+      "file": "04-damaged-storage-no-warning.png",
+      "url": "http://127.0.0.1:63335/app",
+      "capturedAt": "2026-11-24T13:10:52.610Z"
+    }
+  ],
+  "isolation": "Fresh Chrome profiles with requests limited to the test site.",
+  "sourceHashes": {
+    "src/lib/repo/localRepo.ts": "6e27b5bdba0eb54cf83d0f2e0323eecc6913be5983496d865ac3d01b7cc2ab23",
+    "src/pages/NewSet.tsx": "1ed50ba1f8aa500bfeebfcfedcb6c2449d3ffe15f01a3a4e420bf6b38d173a79",
+    "submission-support/tests/scaffold.ts": "260715c3e61c473d3f883ec0c71ae5a2b92c32e2bfaa3c25848883b18ac6081c",
+    "submission-support/tests/validation/browser-storage.cjs": "9edb86f6d5e521b9f39ffe3e73efcabbf75ac81cc66f04c10bba8740d4b66f16",
+    "submission-support/tests/validation/browser-data.cjs": "138fcb736a5a6bc4ed02d6d678b74f06c25b79981c5e6496d4736792dc7ff6e3",
+    "submission-support/tests/validation/browser-support.cjs": "db6648cdef86c59016b4f28d28a123776be0b857468ed86b8673a6a9d0bbb2b9",
+    "submission-support/tests/validation/stub-controls.test.ts": "1a24e3f6e85199af689de4763adf79758b16517e5e5aec30d715c3c6ea1a8d91",
+    "submission-support/tests/validation/vitest.config.ts": "1c9351e36db58934cf8c7c28d10d83df7d91b4656bba9848e1bbcb569b8ffa68"
+  },
+  "recordedAt": "2026-11-24T13:10:37.799Z",
+  "node": "v24.15.0",
+  "platform": "win32 x64",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "revision": "73f9d4a9d13a585714388668d746dd5c579d6fdd",
+  "browser": "157.0.8103.79",
+  "completedAt": "2026-11-24T13:10:54.353Z"
+}

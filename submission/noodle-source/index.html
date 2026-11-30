@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en" data-theme="night" data-skin="classic">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Noodle turns your study notes into flashcards, quizzes and mini-games, with XP and daily streaks." />
+    <meta name="theme-color" content="#171A38" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Noodle</title>
+    <script>
+      try {
+        var s = JSON.parse(localStorage.getItem('noodle:settings') || '{}')
+        if (s.state && s.state.theme) document.documentElement.dataset.theme = s.state.theme
+        // The store theme, so the first paint already wears it. The app checks it is owned once it has loaded.
+        if (s.state && /^[a-z0-9-]{1,40}$/.test(s.state.skin || '')) document.documentElement.dataset.skin = s.state.skin
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
